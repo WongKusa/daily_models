@@ -6887,9 +6887,9 @@
             "output": 393216
         },
         "pricing": {
-            "input": "0.00000029913",
-            "output": "0.00000059826",
-            "input_cache_read": "0.00000002478",
+            "input": "0.00000020787",
+            "output": "0.00000041574",
+            "input_cache_read": "0.00000001722",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -6926,9 +6926,9 @@
             "output": 1048576
         },
         "pricing": {
-            "input": "0.0000000284",
+            "input": "0.0000000199",
             "output": "0.00000045",
-            "input_cache_read": "0.0000000284",
+            "input_cache_read": "0.0000000199",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7747,30 +7747,30 @@
         },
         "limit": {
             "context": 262144,
-            "output": 65536
+            "output": 40960
         },
         "pricing": {
-            "input": "0.00000008",
-            "output": "0.00000013",
-            "input_cache_read": "0.00000004",
+            "input": "0.000000075",
+            "output": "0.00000011",
+            "input_cache_read": "0.000000067",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "temperature",
-            "top_p",
-            "top_k",
-            "frequency_penalty",
-            "presence_penalty",
-            "repetition_penalty",
-            "stop",
-            "seed",
-            "max_tokens",
             "response_format",
             "structured_outputs",
             "tools",
             "tool_choice",
+            "temperature",
+            "top_p",
+            "top_k",
+            "min_p",
+            "presence_penalty",
+            "repetition_penalty",
+            "stop",
+            "max_tokens",
+            "max_completion_tokens",
             "logprobs",
             "top_logprobs"
         ]
@@ -11605,46 +11605,6 @@
             "response_format"
         ]
     },
-    "kimi-k2": {
-        "oid": "moonshotai/kimi-k2",
-        "hf_slug": "moonshotai/Kimi-K2-Instruct",
-        "name": "Kimi K2 0711",
-        "author": "moonshotai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 131072,
-            "output": 98304
-        },
-        "pricing": {
-            "input": "0.00000057",
-            "output": "0.0000023",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "top_k",
-            "repetition_penalty",
-            "tools",
-            "tool_choice"
-        ]
-    },
     "dolphin-mistral-24b-venice-edition": {
         "oid": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
         "hf_slug": "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
@@ -14109,50 +14069,6 @@
             "tool_choice"
         ]
     },
-    "gpt-4o-mini": {
-        "oid": "openai/gpt-4o-mini",
-        "hf_slug": null,
-        "name": "GPT-4o-mini",
-        "author": "openai",
-        "reasoning": false,
-        "tool_call": false,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 128000,
-            "output": 16384
-        },
-        "pricing": {
-            "input": "0.00000015",
-            "output": "0.0000006",
-            "input_cache_read": "0.000000075",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "web_search_options",
-            "seed",
-            "logit_bias",
-            "logprobs",
-            "top_logprobs",
-            "response_format",
-            "structured_outputs"
-        ]
-    },
     "gpt-4o-mini-2024-07-18": {
         "oid": "openai/gpt-4o-mini-2024-07-18",
         "hf_slug": null,
@@ -14198,6 +14114,50 @@
             "top_logprobs",
             "top_p",
             "web_search_options"
+        ]
+    },
+    "gpt-4o-mini": {
+        "oid": "openai/gpt-4o-mini",
+        "hf_slug": null,
+        "name": "GPT-4o-mini",
+        "author": "openai",
+        "reasoning": false,
+        "tool_call": false,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image",
+                "file"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 128000,
+            "output": 16384
+        },
+        "pricing": {
+            "input": "0.00000015",
+            "output": "0.0000006",
+            "input_cache_read": "0.000000075",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "temperature",
+            "top_p",
+            "max_completion_tokens",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "web_search_options",
+            "seed",
+            "logit_bias",
+            "logprobs",
+            "top_logprobs",
+            "response_format",
+            "structured_outputs"
         ]
     },
     "gemma-2-27b-it": {
