@@ -1,4 +1,66 @@
 {
+    "stepfun/step-5": {
+        "hf_slug": null,
+        "name": "Step 5",
+        "author": "stepfun",
+        "reasoning": true,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image",
+                "video"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 1000000,
+            "output": 64000
+        },
+        "pricing": {
+            "input": "0.000001",
+            "output": "0.0000027",
+            "input_cache_read": "0.0000001",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "temperature",
+            "max_tokens",
+            "tools",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "logprobs",
+            "top_logprobs",
+            "response_format",
+            "structured_outputs"
+        ],
+        "reasoning_config": {
+            "start_token": null,
+            "end_token": null,
+            "is_mandatory_reasoning": true,
+            "supports_reasoning_effort": true,
+            "supported_reasoning_efforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+            ],
+            "default_reasoning_effort": "max",
+            "reasoning_return_mechanism": "reasoning-content"
+        },
+        "scrape_metadata": {
+            "last_update_datetime": "2026-12-01 15:09:49",
+            "source": "openrouter",
+            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
+        }
+    },
     "inclusionai/lingsante-3.1-air-vl": {
         "hf_slug": "inclusionAI/LingSante-3.1-air-VL",
         "name": "LingSante 3.1 Air VL",
@@ -54,7 +116,64 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
+            "source": "openrouter",
+            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
+        }
+    },
+    "inclusionai/ling-3.2-air": {
+        "hf_slug": "inclusionAI/Ling-3.2-air",
+        "name": "Ling 3.2 Air",
+        "author": "inclusionai",
+        "reasoning": true,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 262144,
+            "output": 32768
+        },
+        "pricing": {
+            "input": "0.0000005",
+            "output": "0.000001",
+            "input_cache_read": "0.00000005",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "min_p",
+            "seed",
+            "tools",
+            "tool_choice"
+        ],
+        "reasoning_config": {
+            "start_token": null,
+            "end_token": null,
+            "is_mandatory_reasoning": false,
+            "supports_reasoning_effort": false,
+            "supported_reasoning_efforts": [],
+            "default_reasoning_effort": null,
+            "reasoning_return_mechanism": "reasoning-content"
+        },
+        "scrape_metadata": {
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -115,7 +234,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -176,7 +295,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -237,7 +356,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -301,7 +420,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -365,7 +484,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -407,7 +526,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -449,7 +568,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -497,7 +616,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -559,7 +678,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -618,7 +737,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -653,12 +772,12 @@
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "max_tokens",
             "seed",
+            "max_tokens",
             "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "structured_outputs",
             "verbosity"
         ],
         "reasoning_config": {
@@ -677,7 +796,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -736,7 +855,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -771,12 +890,12 @@
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "max_tokens",
             "seed",
+            "max_tokens",
             "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "structured_outputs",
             "verbosity"
         ],
         "reasoning_config": {
@@ -795,7 +914,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -818,26 +937,32 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 65536
+            "output": 1048576
         },
         "pricing": {
-            "input": "0.000000035",
-            "output": "0.0000001405",
-            "input_cache_read": "0.0000000015",
+            "input": "0.00000005",
+            "output": "0.0000002",
+            "input_cache_read": "0.000000003",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "temperature",
+            "top_p",
+            "top_k",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "stop",
+            "seed",
+            "max_tokens",
             "response_format",
             "structured_outputs",
             "tools",
-            "tool_choice",
-            "temperature",
-            "stop",
-            "max_completion_tokens",
-            "reasoning_effort",
-            "max_tokens"
+            "logprobs",
+            "top_logprobs",
+            "tool_choice"
         ],
         "reasoning_config": {
             "start_token": "<think>",
@@ -849,7 +974,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -913,7 +1038,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -970,7 +1095,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1032,7 +1157,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1087,7 +1212,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1116,10 +1241,10 @@
             "output": 1048576
         },
         "pricing": {
-            "input": "0.000002",
-            "output": "0.00001",
-            "input_cache_read": "0.0000001",
-            "input_cache_write": "0.0000001875"
+            "input": "0.000004",
+            "output": "0.00002",
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.000000375"
         },
         "supported_parameters": [
             "reasoning",
@@ -1148,65 +1273,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "nex-agi/nex-n2.6": {
-        "hf_slug": "nex-agi/Nex-N2.6",
-        "name": "Nex-N2.6",
-        "author": "nex-agi",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": 262144
-        },
-        "pricing": {
-            "input": "0.00000012",
-            "output": "0.0000004",
-            "input_cache_read": "0.000000024",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "max_tokens",
-            "temperature",
-            "top_k",
-            "top_p",
-            "structured_outputs",
-            "tools",
-            "tool_choice",
-            "logprobs",
-            "top_logprobs",
-            "response_format"
-        ],
-        "reasoning_config": {
-            "start_token": "<think>",
-            "end_token": "</think>",
-            "is_mandatory_reasoning": true,
-            "supports_reasoning_effort": true,
-            "supported_reasoning_efforts": [
-                "high",
-                "medium"
-            ],
-            "default_reasoning_effort": "high",
-            "reasoning_return_mechanism": "reasoning-content"
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1275,7 +1342,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1334,7 +1401,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1397,7 +1464,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1458,7 +1525,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1515,7 +1582,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1572,7 +1639,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1629,7 +1696,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1671,7 +1738,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1713,7 +1780,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1770,7 +1837,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1828,7 +1895,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1897,7 +1964,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1939,7 +2006,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -1980,7 +2047,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2021,7 +2088,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2056,13 +2123,13 @@
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "max_completion_tokens",
+            "seed",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "verbosity",
-            "response_format",
-            "seed",
-            "structured_outputs"
+            "verbosity"
         ],
         "reasoning_config": {
             "start_token": null,
@@ -2080,7 +2147,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2115,12 +2182,12 @@
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "max_tokens",
             "seed",
+            "max_tokens",
             "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "structured_outputs",
             "verbosity"
         ],
         "reasoning_config": {
@@ -2139,7 +2206,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2200,7 +2267,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2268,14 +2335,14 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
     },
     "deepseek/deepseek-v4.1-flash-1017": {
         "hf_slug": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017",
+        "name": "DeepSeek V4.1 Flash 1017 (batch)",
         "author": "deepseek",
         "reasoning": true,
         "tool_call": true,
@@ -2291,28 +2358,27 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 1048576
+            "output": null
         },
         "pricing": {
-            "input": "0.000000036",
-            "output": "0.0000005",
-            "input_cache_read": "0.00000001",
+            "input": "0.000000035",
+            "output": "0.000000149",
+            "input_cache_read": "0.0000000029",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "max_tokens",
             "temperature",
             "top_p",
-            "top_k",
-            "min_p",
+            "stop",
             "frequency_penalty",
             "presence_penalty",
+            "top_k",
             "repetition_penalty",
-            "stop",
-            "seed",
-            "max_tokens",
             "logit_bias",
+            "min_p",
             "response_format",
             "structured_outputs",
             "tools",
@@ -2334,7 +2400,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2397,7 +2463,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2463,7 +2529,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2523,105 +2589,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "moondream/moondream3-preview": {
-        "hf_slug": "moondream/moondream3-preview",
-        "name": "Moondream 3 Preview",
-        "author": "moondream",
-        "reasoning": true,
-        "tool_call": false,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 32000,
-            "output": 4096
-        },
-        "pricing": {
-            "input": "0.0000003",
-            "output": "0.0000025",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "temperature",
-            "top_p",
-            "max_tokens",
-            "max_completion_tokens"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": false,
-            "supports_reasoning_effort": null,
-            "supported_reasoning_efforts": null,
-            "default_reasoning_effort": null,
-            "reasoning_return_mechanism": null
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "moondream/moondream3.1-9b-a2b": {
-        "hf_slug": "moondream/moondream3.1-9B-A2B",
-        "name": "Moondream 3.1",
-        "author": "moondream",
-        "reasoning": true,
-        "tool_call": false,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 32000,
-            "output": 4096
-        },
-        "pricing": {
-            "input": "0.0000003",
-            "output": "0.0000025",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "temperature",
-            "top_p",
-            "max_tokens",
-            "max_completion_tokens"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": false,
-            "supports_reasoning_effort": null,
-            "supported_reasoning_efforts": null,
-            "default_reasoning_effort": null,
-            "reasoning_return_mechanism": null
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2684,7 +2652,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2745,7 +2713,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2806,7 +2774,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2835,10 +2803,10 @@
             "output": 1048576
         },
         "pricing": {
-            "input": "0.000002",
-            "output": "0.00001",
-            "input_cache_read": "0.0000001",
-            "input_cache_write": "0.0000001875"
+            "input": "0.000004",
+            "output": "0.00002",
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.000000375"
         },
         "supported_parameters": [
             "reasoning",
@@ -2867,7 +2835,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2912,7 +2880,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -2957,7 +2925,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3020,7 +2988,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3043,7 +3011,7 @@
             ]
         },
         "limit": {
-            "context": 1000000,
+            "context": 262144,
             "output": 32768
         },
         "pricing": {
@@ -3084,7 +3052,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3143,7 +3111,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3203,7 +3171,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3261,14 +3229,14 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
     },
     "openai/gpt-6.1-sol-pro": {
         "hf_slug": null,
-        "name": "GPT-6.1 Sol Pro",
+        "name": "GPT-6.1 Sol Pro (batch)",
         "author": "openai",
         "reasoning": true,
         "tool_call": true,
@@ -3288,74 +3256,18 @@
             "output": 128000
         },
         "pricing": {
-            "input": "0.000002",
-            "output": "0.00001",
-            "input_cache_read": "0.0000001",
-            "input_cache_write": "0.0000025"
+            "input": "0.000001",
+            "output": "0.000005",
+            "input_cache_read": "0.00000005",
+            "input_cache_write": "0.00000125"
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "max_completion_tokens",
-            "tools",
-            "tool_choice",
-            "verbosity",
-            "response_format",
             "seed",
-            "structured_outputs"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": true,
-            "supports_reasoning_effort": true,
-            "supported_reasoning_efforts": [
-                "low",
-                "medium",
-                "high",
-                "xhigh",
-                "max"
-            ],
-            "default_reasoning_effort": "medium",
-            "reasoning_return_mechanism": null
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "openai/gpt-6.1-sol": {
-        "hf_slug": null,
-        "name": "GPT-6.1 Sol",
-        "author": "openai",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "file",
-                "image",
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 1050000,
-            "output": 128000
-        },
-        "pricing": {
-            "input": "0.000002",
-            "output": "0.00001",
-            "input_cache_read": "0.0000001",
-            "input_cache_write": "0.0000025"
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
             "max_tokens",
+            "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
             "verbosity"
@@ -3376,7 +3288,66 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
+            "source": "openrouter",
+            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
+        }
+    },
+    "openai/gpt-6.1-sol": {
+        "hf_slug": null,
+        "name": "GPT-6.1 Sol (batch)",
+        "author": "openai",
+        "reasoning": true,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "file",
+                "image",
+                "text"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 1050000,
+            "output": 128000
+        },
+        "pricing": {
+            "input": "0.000001",
+            "output": "0.000005",
+            "input_cache_read": "0.00000005",
+            "input_cache_write": "0.00000125"
+        },
+        "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "seed",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "verbosity"
+        ],
+        "reasoning_config": {
+            "start_token": null,
+            "end_token": null,
+            "is_mandatory_reasoning": true,
+            "supports_reasoning_effort": true,
+            "supported_reasoning_efforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+            ],
+            "default_reasoning_effort": "medium",
+            "reasoning_return_mechanism": null
+        },
+        "scrape_metadata": {
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3435,7 +3406,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3496,7 +3467,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3560,7 +3531,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3621,7 +3592,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3687,7 +3658,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3741,7 +3712,7 @@
             "reasoning_return_mechanism": "none"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3795,7 +3766,7 @@
             "reasoning_return_mechanism": "none"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3856,7 +3827,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3914,7 +3885,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -3973,7 +3944,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4032,7 +4003,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4091,7 +4062,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4150,7 +4121,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4208,7 +4179,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4265,7 +4236,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4325,7 +4296,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4387,7 +4358,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4447,7 +4418,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4508,7 +4479,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4571,7 +4542,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4629,7 +4600,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4684,7 +4655,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4739,7 +4710,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4793,7 +4764,7 @@
             "reasoning_return_mechanism": "reasoning"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4847,7 +4818,7 @@
             "reasoning_return_mechanism": "reasoning"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4908,7 +4879,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -4931,12 +4902,12 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 1048576
+            "output": 393216
         },
         "pricing": {
-            "input": "0.000000051",
-            "output": "0.000000567",
-            "input_cache_read": "0.000000018",
+            "input": "0.0000000507",
+            "output": "0.0000002028",
+            "input_cache_read": "0.000000001014",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -4944,15 +4915,8 @@
             "include_reasoning",
             "temperature",
             "top_p",
-            "top_k",
-            "min_p",
-            "frequency_penalty",
-            "presence_penalty",
-            "repetition_penalty",
-            "stop",
-            "seed",
             "max_tokens",
-            "logit_bias",
+            "stop",
             "response_format",
             "structured_outputs",
             "tools",
@@ -4972,126 +4936,14 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "nex-agi/nex-n2.5-mini": {
-        "hf_slug": "nex-agi/Nex-N2.5-mini",
-        "name": "Nex-N2.5-Mini",
-        "author": "nex-agi",
-        "reasoning": true,
-        "tool_call": false,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": 262144
-        },
-        "pricing": {
-            "input": "0.000000025",
-            "output": "0.0000001",
-            "input_cache_read": "0.0000000025",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "max_tokens",
-            "temperature",
-            "top_k",
-            "top_p",
-            "structured_outputs",
-            "logprobs",
-            "top_logprobs"
-        ],
-        "reasoning_config": {
-            "start_token": "<think>",
-            "end_token": "</think>",
-            "is_mandatory_reasoning": null,
-            "supports_reasoning_effort": true,
-            "supported_reasoning_efforts": [
-                "medium",
-                "high"
-            ],
-            "default_reasoning_effort": "high",
-            "reasoning_return_mechanism": "reasoning-content"
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "nex-agi/nex-n2.5-pro": {
-        "hf_slug": "nex-agi/Nex-N2.5-Pro",
-        "name": "Nex-N2.5-Pro",
-        "author": "nex-agi",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": 262144
-        },
-        "pricing": {
-            "input": "0.000000075",
-            "output": "0.00000025",
-            "input_cache_read": "0.000000015",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "max_tokens",
-            "temperature",
-            "top_k",
-            "top_p",
-            "structured_outputs",
-            "tools",
-            "tool_choice",
-            "logprobs",
-            "top_logprobs"
-        ],
-        "reasoning_config": {
-            "start_token": "<think>",
-            "end_token": "</think>",
-            "is_mandatory_reasoning": null,
-            "supports_reasoning_effort": true,
-            "supported_reasoning_efforts": [
-                "high",
-                "medium"
-            ],
-            "default_reasoning_effort": "high",
-            "reasoning_return_mechanism": "reasoning-content"
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
     },
     "openai/gpt-6-astra": {
         "hf_slug": null,
-        "name": "GPT-6 Astra",
+        "name": "GPT-6 Astra (batch)",
         "author": "openai",
         "reasoning": true,
         "tool_call": true,
@@ -5111,19 +4963,20 @@
             "output": 128000
         },
         "pricing": {
-            "input": "0.00001",
-            "output": "0.00005",
-            "input_cache_read": "0.000001",
-            "input_cache_write": "0.0000125"
+            "input": "0.000005",
+            "output": "0.000025",
+            "input_cache_read": "0.0000005",
+            "input_cache_write": "0.00000625"
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "seed",
             "max_tokens",
-            "tools",
-            "tool_choice",
             "response_format",
             "structured_outputs",
+            "tools",
+            "tool_choice",
             "verbosity"
         ],
         "reasoning_config": {
@@ -5142,14 +4995,14 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
     },
     "openai/gpt-6-astra-pro": {
         "hf_slug": null,
-        "name": "GPT-6 Astra Pro",
+        "name": "GPT-6 Astra Pro (batch)",
         "author": "openai",
         "reasoning": true,
         "tool_call": true,
@@ -5169,20 +5022,20 @@
             "output": 128000
         },
         "pricing": {
-            "input": "0.00001",
-            "output": "0.00005",
-            "input_cache_read": "0.000001",
-            "input_cache_write": "0.0000125"
+            "input": "0.000005",
+            "output": "0.000025",
+            "input_cache_read": "0.0000005",
+            "input_cache_write": "0.00000625"
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "max_completion_tokens",
-            "tools",
-            "tool_choice",
             "seed",
+            "max_tokens",
             "response_format",
             "structured_outputs",
+            "tools",
+            "tool_choice",
             "verbosity"
         ],
         "reasoning_config": {
@@ -5201,7 +5054,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5267,7 +5120,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5330,7 +5183,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5392,7 +5245,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5451,7 +5304,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5511,7 +5364,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5573,7 +5426,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5629,7 +5482,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5689,7 +5542,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5752,7 +5605,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5814,7 +5667,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5878,7 +5731,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5924,7 +5777,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -5972,7 +5825,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6020,7 +5873,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6084,7 +5937,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6149,7 +6002,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6208,7 +6061,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6249,7 +6102,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6304,7 +6157,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6367,7 +6220,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6393,7 +6246,7 @@
         },
         "pricing": {
             "input": "0.0000000999",
-            "output": "0.000005",
+            "output": "0.0000044",
             "input_cache_read": "0.0000000999",
             "input_cache_write": null
         },
@@ -6428,7 +6281,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6489,7 +6342,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6548,7 +6401,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6600,7 +6453,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6661,7 +6514,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6721,64 +6574,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "inclusionai/ling-3.0-tiny": {
-        "hf_slug": "inclusionAI/Ling-3.0-tiny",
-        "name": "Ling 3.0 Tiny",
-        "author": "inclusionai",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": 250000
-        },
-        "pricing": {
-            "input": "0.000000015",
-            "output": "0.000000045",
-            "input_cache_read": "0.000000003",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "temperature",
-            "top_p",
-            "max_tokens",
-            "stop",
-            "seed",
-            "frequency_penalty",
-            "presence_penalty",
-            "response_format",
-            "tools",
-            "logprobs",
-            "top_logprobs",
-            "structured_outputs",
-            "tool_choice"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": false,
-            "supports_reasoning_effort": false,
-            "supported_reasoning_efforts": null,
-            "default_reasoning_effort": null,
-            "reasoning_return_mechanism": "reasoning-content"
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6840,7 +6636,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6903,7 +6699,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -6968,7 +6764,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7024,7 +6820,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7066,7 +6862,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7107,7 +6903,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7148,7 +6944,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7189,7 +6985,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7248,7 +7044,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7306,7 +7102,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7366,7 +7162,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7426,7 +7222,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7491,7 +7287,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7556,7 +7352,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7618,7 +7414,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7677,7 +7473,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7736,7 +7532,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7795,7 +7591,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7854,7 +7650,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7881,10 +7677,10 @@
             "output": 128000
         },
         "pricing": {
-            "input": "0.000002",
-            "output": "0.00001",
-            "input_cache_read": "0.0000002",
-            "input_cache_write": "0.0000025"
+            "input": "0.0000025",
+            "output": "0.000015",
+            "input_cache_read": "0.00000025",
+            "input_cache_write": "0.000003125"
         },
         "supported_parameters": [
             "reasoning",
@@ -7913,7 +7709,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -7940,10 +7736,10 @@
             "output": 128000
         },
         "pricing": {
-            "input": "0.000002",
-            "output": "0.00001",
-            "input_cache_read": "0.0000002",
-            "input_cache_write": "0.0000025"
+            "input": "0.0000025",
+            "output": "0.000015",
+            "input_cache_read": "0.00000025",
+            "input_cache_write": "0.000003125"
         },
         "supported_parameters": [
             "reasoning",
@@ -7972,7 +7768,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8032,7 +7828,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8082,7 +7878,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8132,7 +7928,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8188,7 +7984,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8247,7 +8043,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8300,14 +8096,14 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
     },
     "z-ai/glm-5.2": {
         "hf_slug": "zai-org/GLM-5.2",
-        "name": "GLM 5.2 (batch)",
+        "name": "GLM 5.2",
         "author": "z-ai",
         "reasoning": true,
         "tool_call": true,
@@ -8322,12 +8118,12 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 1048576
+            "output": 131072
         },
         "pricing": {
-            "input": "0.000000322",
-            "output": "0.000000989",
-            "input_cache_read": "0.000000109",
+            "input": "0.0000000069",
+            "output": "0.00000261",
+            "input_cache_read": "0.00000013",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -8335,21 +8131,16 @@
             "include_reasoning",
             "max_tokens",
             "temperature",
-            "stop",
             "top_p",
-            "top_k",
-            "min_p",
+            "stop",
             "frequency_penalty",
             "presence_penalty",
-            "repetition_penalty",
             "seed",
-            "logit_bias",
+            "top_k",
+            "repetition_penalty",
             "response_format",
-            "structured_outputs",
             "tools",
-            "tool_choice",
-            "logprobs",
-            "top_logprobs"
+            "tool_choice"
         ],
         "reasoning_config": {
             "start_token": "<think>",
@@ -8364,7 +8155,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8424,7 +8215,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8483,7 +8274,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8543,7 +8334,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8602,7 +8393,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8663,7 +8454,7 @@
             "reasoning_return_mechanism": "content-string"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8724,7 +8515,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8783,7 +8574,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8841,7 +8632,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8886,7 +8677,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -8948,7 +8739,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9001,7 +8792,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9063,7 +8854,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9123,7 +8914,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9182,7 +8973,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9242,7 +9033,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9302,7 +9093,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9363,7 +9154,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9422,7 +9213,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9479,7 +9270,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9537,7 +9328,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9562,9 +9353,9 @@
             "output": 393216
         },
         "pricing": {
-            "input": "0.000000888188",
-            "output": "0.0000015069",
-            "input_cache_read": "0.0000002",
+            "input": "0.00000083655",
+            "output": "0.0000016731",
+            "input_cache_read": "0.0000000693",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -9572,17 +9363,12 @@
             "include_reasoning",
             "temperature",
             "top_p",
-            "top_k",
-            "min_p",
-            "stop",
             "max_tokens",
-            "logit_bias",
-            "frequency_penalty",
-            "presence_penalty",
-            "repetition_penalty",
+            "stop",
+            "response_format",
+            "structured_outputs",
             "tools",
-            "tool_choice",
-            "response_format"
+            "tool_choice"
         ],
         "reasoning_config": {
             "start_token": "<think>",
@@ -9597,7 +9383,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9622,9 +9408,9 @@
             "output": 1048576
         },
         "pricing": {
-            "input": "0.00000005",
+            "input": "0.0000000474",
             "output": "0.00000045",
-            "input_cache_read": "0.00000005",
+            "input_cache_read": "0.0000000474",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -9657,7 +9443,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9714,7 +9500,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9759,7 +9545,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9818,7 +9604,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9875,7 +9661,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9936,7 +9722,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -9960,7 +9746,7 @@
         },
         "limit": {
             "context": 262144,
-            "output": 262144
+            "output": 65024
         },
         "pricing": {
             "input": "0.0000001",
@@ -9971,18 +9757,14 @@
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "frequency_penalty",
-            "presence_penalty",
-            "repetition_penalty",
             "temperature",
-            "top_k",
-            "top_p",
             "max_tokens",
-            "response_format",
-            "logprobs",
-            "top_logprobs",
+            "stop",
+            "seed",
+            "top_p",
             "tools",
             "tool_choice",
+            "response_format",
             "structured_outputs"
         ],
         "reasoning_config": {
@@ -9995,7 +9777,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10055,7 +9837,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10108,7 +9890,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10167,7 +9949,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10223,7 +10005,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10280,7 +10062,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10331,7 +10113,7 @@
             "reasoning_return_mechanism": "content-string"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10389,7 +10171,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10447,7 +10229,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10505,7 +10287,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10546,7 +10328,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10587,7 +10369,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10638,7 +10420,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10700,7 +10482,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10760,7 +10542,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10821,7 +10603,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10878,7 +10660,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10936,7 +10718,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -10997,7 +10779,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11057,7 +10839,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11118,7 +10900,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11178,7 +10960,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11238,7 +11020,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11296,7 +11078,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11356,7 +11138,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11391,12 +11173,12 @@
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "max_completion_tokens",
-            "tools",
-            "tool_choice",
             "seed",
+            "max_tokens",
             "response_format",
             "structured_outputs",
+            "tools",
+            "tool_choice",
             "verbosity"
         ],
         "reasoning_config": {
@@ -11414,7 +11196,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11464,7 +11246,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11525,7 +11307,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11585,7 +11367,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11645,7 +11427,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11704,7 +11486,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11757,7 +11539,7 @@
             "reasoning_return_mechanism": "content-string"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11811,7 +11593,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11871,7 +11653,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11929,7 +11711,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -11983,7 +11765,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12030,7 +11812,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12091,7 +11873,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12148,7 +11930,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12203,7 +11985,7 @@
             "reasoning_return_mechanism": "reasoning-content"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12265,7 +12047,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12323,7 +12105,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12374,7 +12156,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12431,7 +12213,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12489,7 +12271,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12543,7 +12325,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12593,7 +12375,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12645,7 +12427,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12702,7 +12484,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12756,7 +12538,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12810,7 +12592,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12864,7 +12646,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12918,7 +12700,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -12973,7 +12755,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13026,7 +12808,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13080,7 +12862,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13121,7 +12903,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13162,7 +12944,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13203,7 +12985,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13244,7 +13026,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13285,7 +13067,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13326,7 +13108,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13367,7 +13149,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13408,7 +13190,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13449,7 +13231,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13490,7 +13272,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13531,7 +13313,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13572,7 +13354,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13613,7 +13395,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13670,7 +13452,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13726,7 +13508,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13782,7 +13564,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13831,7 +13613,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13872,7 +13654,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13913,7 +13695,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13954,7 +13736,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -13995,7 +13777,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14036,7 +13818,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14077,7 +13859,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14130,7 +13912,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14185,7 +13967,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14236,7 +14018,7 @@
             "reasoning_return_mechanism": "none"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14277,7 +14059,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14318,7 +14100,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14373,7 +14155,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14432,7 +14214,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14490,7 +14272,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14545,7 +14327,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14600,7 +14382,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14640,8 +14422,8 @@
             "top_p",
             "top_k",
             "stop",
-            "tool_choice",
             "tools",
+            "tool_choice",
             "structured_outputs",
             "response_format"
         ],
@@ -14655,7 +14437,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14708,7 +14490,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14764,7 +14546,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14809,7 +14591,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14867,7 +14649,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14920,7 +14702,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -14975,7 +14757,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15032,7 +14814,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15089,7 +14871,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15147,7 +14929,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15206,7 +14988,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15258,7 +15040,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15316,7 +15098,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15374,7 +15156,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15432,7 +15214,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15495,7 +15277,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15558,7 +15340,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15611,7 +15393,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15666,7 +15448,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15717,7 +15499,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15768,7 +15550,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15819,7 +15601,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15870,7 +15652,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15927,7 +15709,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -15983,7 +15765,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16040,7 +15822,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16097,7 +15879,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16147,7 +15929,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16203,7 +15985,7 @@
             "reasoning_return_mechanism": "none"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16252,7 +16034,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16301,7 +16083,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16355,120 +16137,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "google/gemini-2.5-flash": {
-        "hf_slug": "",
-        "name": "Gemini 2.5 Flash",
-        "author": "google",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "file",
-                "image",
-                "text",
-                "audio",
-                "video"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 1048576,
-            "output": 65535
-        },
-        "pricing": {
-            "input": "0.0000003",
-            "output": "0.0000025",
-            "input_cache_read": "0.00000003",
-            "input_cache_write": "0.00000008333333333333334"
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "structured_outputs",
-            "response_format",
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "seed",
-            "tools",
-            "tool_choice",
-            "stop"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": null,
-            "supports_reasoning_effort": null,
-            "supported_reasoning_efforts": null,
-            "default_reasoning_effort": null,
-            "reasoning_return_mechanism": null
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "google/gemini-2.5-pro": {
-        "hf_slug": "",
-        "name": "Gemini 2.5 Pro",
-        "author": "google",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image",
-                "file",
-                "audio",
-                "video"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 1048576,
-            "output": 65536
-        },
-        "pricing": {
-            "input": "0.00000125",
-            "output": "0.00001",
-            "input_cache_read": "0.000000125",
-            "input_cache_write": "0.000000375"
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "structured_outputs",
-            "response_format",
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "seed",
-            "tools",
-            "tool_choice"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": true,
-            "supports_reasoning_effort": null,
-            "supported_reasoning_efforts": null,
-            "default_reasoning_effort": null,
-            "reasoning_return_mechanism": null
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16520,7 +16189,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16576,7 +16245,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16633,7 +16302,7 @@
             "reasoning_return_mechanism": "none"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16687,7 +16356,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16746,7 +16415,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16756,7 +16425,7 @@
         "name": "Qwen3 14B",
         "author": "qwen",
         "reasoning": true,
-        "tool_call": false,
+        "tool_call": true,
         "release_date": null,
         "modalities": {
             "input": [
@@ -16768,18 +16437,17 @@
         },
         "limit": {
             "context": 40960,
-            "output": 40960
+            "output": 16384
         },
         "pricing": {
-            "input": "0.0000001",
-            "output": "0.00000022",
+            "input": "0.00000012",
+            "output": "0.00000024",
             "input_cache_read": null,
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "structured_outputs",
             "response_format",
             "max_tokens",
             "temperature",
@@ -16788,9 +16456,13 @@
             "frequency_penalty",
             "presence_penalty",
             "repetition_penalty",
+            "top_k",
             "seed",
-            "logprobs",
-            "top_logprobs"
+            "min_p",
+            "tools",
+            "tool_choice",
+            "structured_outputs",
+            "logit_bias"
         ],
         "reasoning_config": {
             "start_token": "<think>",
@@ -16802,7 +16474,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16861,7 +16533,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16913,7 +16585,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16965,7 +16637,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -16989,7 +16661,7 @@
         },
         "limit": {
             "context": 1047576,
-            "output": null
+            "output": 32768
         },
         "pricing": {
             "input": "0.000002",
@@ -16998,14 +16670,14 @@
             "input_cache_write": null
         },
         "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
+            "seed",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "structured_outputs",
-            "response_format",
-            "seed"
+            "temperature",
+            "top_p"
         ],
         "reasoning_config": {
             "start_token": null,
@@ -17017,7 +16689,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17041,7 +16713,7 @@
         },
         "limit": {
             "context": 1047576,
-            "output": null
+            "output": 32768
         },
         "pricing": {
             "input": "0.0000004",
@@ -17050,14 +16722,14 @@
             "input_cache_write": null
         },
         "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
+            "seed",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "structured_outputs",
-            "response_format",
-            "seed"
+            "temperature",
+            "top_p"
         ],
         "reasoning_config": {
             "start_token": null,
@@ -17069,7 +16741,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17121,7 +16793,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17180,7 +16852,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17235,7 +16907,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17286,7 +16958,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17345,7 +17017,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17402,7 +17074,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17460,7 +17132,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17514,7 +17186,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17570,7 +17242,7 @@
             "reasoning_return_mechanism": "content-string"
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17628,7 +17300,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17684,7 +17356,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17736,7 +17408,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17786,7 +17458,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17837,7 +17509,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17891,7 +17563,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17936,7 +17608,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -17993,7 +17665,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18049,7 +17721,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18100,7 +17772,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18155,7 +17827,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18205,7 +17877,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18260,7 +17932,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18311,7 +17983,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18365,7 +18037,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18422,7 +18094,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18471,7 +18143,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18519,7 +18191,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18568,7 +18240,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18628,7 +18300,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18682,7 +18354,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18736,7 +18408,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18791,7 +18463,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18849,7 +18521,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18904,7 +18576,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -18961,61 +18633,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "cohere/command-r-plus-08-2024": {
-        "hf_slug": "CohereLabs/c4ai-command-r-plus-08-2024",
-        "name": "Command R+ (08-2024)",
-        "author": "cohere",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 128000,
-            "output": 4000
-        },
-        "pricing": {
-            "input": "0.0000025",
-            "output": "0.00001",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "top_k",
-            "seed",
-            "structured_outputs",
-            "response_format",
-            "tools",
-            "tool_choice"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": null,
-            "supports_reasoning_effort": null,
-            "supported_reasoning_efforts": null,
-            "default_reasoning_effort": null,
-            "reasoning_return_mechanism": null
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19069,17 +18687,17 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
     },
-    "sao10k/l3.1-euryale-70b": {
-        "hf_slug": "Sao10K/L3.1-70B-Euryale-v2.2",
-        "name": "Llama 3.1 Euryale 70B v2.2",
-        "author": "sao10k",
+    "cohere/command-r-plus-08-2024": {
+        "hf_slug": "CohereLabs/c4ai-command-r-plus-08-2024",
+        "name": "Command R+ (08-2024)",
+        "author": "cohere",
         "reasoning": false,
-        "tool_call": false,
+        "tool_call": true,
         "release_date": null,
         "modalities": {
             "input": [
@@ -19090,12 +18708,12 @@
             ]
         },
         "limit": {
-            "context": 131072,
-            "output": 16384
+            "context": 128000,
+            "output": 4000
         },
         "pricing": {
-            "input": "0.00000085",
-            "output": "0.00000085",
+            "input": "0.0000025",
+            "output": "0.00001",
             "input_cache_read": null,
             "input_cache_write": null
         },
@@ -19106,12 +18724,12 @@
             "stop",
             "frequency_penalty",
             "presence_penalty",
-            "repetition_penalty",
             "top_k",
             "seed",
-            "min_p",
-            "logit_bias",
-            "structured_outputs"
+            "structured_outputs",
+            "response_format",
+            "tools",
+            "tool_choice"
         ],
         "reasoning_config": {
             "start_token": null,
@@ -19123,7 +18741,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19179,7 +18797,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19212,21 +18830,22 @@
             "input_cache_write": null
         },
         "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
+            "seed",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "stop",
             "frequency_penalty",
-            "presence_penalty",
-            "web_search_options",
-            "seed",
             "logit_bias",
             "logprobs",
+            "prediction",
+            "presence_penalty",
+            "stop",
+            "temperature",
             "top_logprobs",
-            "response_format",
-            "structured_outputs"
+            "top_p",
+            "web_search_options"
         ],
         "reasoning_config": {
             "start_token": null,
@@ -19238,7 +18857,56 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
+            "source": "openrouter",
+            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
+        }
+    },
+    "meta-llama/llama-3.1-70b-instruct": {
+        "hf_slug": "meta-llama/Meta-Llama-3.1-70B-Instruct",
+        "name": "Llama 3.1 70B Instruct",
+        "author": "meta-llama",
+        "reasoning": false,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 131072,
+            "output": 8192
+        },
+        "pricing": {
+            "input": "0.00000072",
+            "output": "0.00000072",
+            "input_cache_read": null,
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "top_k",
+            "stop",
+            "tools",
+            "tool_choice"
+        ],
+        "reasoning_config": {
+            "start_token": null,
+            "end_token": null,
+            "is_mandatory_reasoning": null,
+            "supports_reasoning_effort": null,
+            "supported_reasoning_efforts": null,
+            "default_reasoning_effort": null,
+            "reasoning_return_mechanism": null
+        },
+        "scrape_metadata": {
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19292,56 +18960,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "meta-llama/llama-3.1-70b-instruct": {
-        "hf_slug": "meta-llama/Meta-Llama-3.1-70B-Instruct",
-        "name": "Llama 3.1 70B Instruct",
-        "author": "meta-llama",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 131072,
-            "output": 8192
-        },
-        "pricing": {
-            "input": "0.00000072",
-            "output": "0.00000072",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "top_k",
-            "stop",
-            "tools",
-            "tool_choice"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": null,
-            "supports_reasoning_effort": null,
-            "supported_reasoning_efforts": null,
-            "default_reasoning_effort": null,
-            "reasoning_return_mechanism": null
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19366,9 +18985,9 @@
             "output": 128000
         },
         "pricing": {
-            "input": "0.00000001656",
-            "output": "0.0000000216",
-            "input_cache_read": "0.0000000108",
+            "input": "0.00000001748",
+            "output": "0.0000000228",
+            "input_cache_read": "0.0000000114",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -19397,7 +19016,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19457,7 +19076,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19467,7 +19086,7 @@
         "name": "GPT-4o-mini",
         "author": "openai",
         "reasoning": false,
-        "tool_call": false,
+        "tool_call": true,
         "release_date": null,
         "modalities": {
             "input": [
@@ -19490,19 +19109,22 @@
             "input_cache_write": null
         },
         "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "web_search_options",
             "seed",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "frequency_penalty",
             "logit_bias",
             "logprobs",
+            "prediction",
+            "presence_penalty",
+            "stop",
+            "temperature",
             "top_logprobs",
-            "response_format",
-            "structured_outputs"
+            "top_p",
+            "web_search_options"
         ],
         "reasoning_config": {
             "start_token": null,
@@ -19514,7 +19136,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19566,7 +19188,67 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
+            "source": "openrouter",
+            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
+        }
+    },
+    "openai/gpt-4o": {
+        "hf_slug": null,
+        "name": "GPT-4o",
+        "author": "openai",
+        "reasoning": false,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image",
+                "file"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 128000,
+            "output": 16384
+        },
+        "pricing": {
+            "input": "0.0000025",
+            "output": "0.00001",
+            "input_cache_read": "0.00000125",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "seed",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "frequency_penalty",
+            "logit_bias",
+            "logprobs",
+            "prediction",
+            "presence_penalty",
+            "stop",
+            "temperature",
+            "top_logprobs",
+            "top_p",
+            "web_search_options"
+        ],
+        "reasoning_config": {
+            "start_token": null,
+            "end_token": null,
+            "is_mandatory_reasoning": null,
+            "supports_reasoning_effort": null,
+            "supported_reasoning_efforts": null,
+            "default_reasoning_effort": null,
+            "reasoning_return_mechanism": null
+        },
+        "scrape_metadata": {
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19625,66 +19307,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
-            "source": "openrouter",
-            "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
-        }
-    },
-    "openai/gpt-4o": {
-        "hf_slug": null,
-        "name": "GPT-4o",
-        "author": "openai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 128000,
-            "output": 16384
-        },
-        "pricing": {
-            "input": "0.0000025",
-            "output": "0.00001",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
-            "tools",
-            "tool_choice",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "web_search_options",
-            "seed",
-            "logit_bias",
-            "logprobs",
-            "top_logprobs",
-            "response_format",
-            "structured_outputs"
-        ],
-        "reasoning_config": {
-            "start_token": null,
-            "end_token": null,
-            "is_mandatory_reasoning": null,
-            "supports_reasoning_effort": null,
-            "supported_reasoning_efforts": null,
-            "default_reasoning_effort": null,
-            "reasoning_return_mechanism": null
-        },
-        "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19738,7 +19361,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19795,7 +19418,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19849,7 +19472,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19905,7 +19528,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -19961,7 +19584,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -20018,7 +19641,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -20076,7 +19699,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -20131,7 +19754,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
@@ -20186,7 +19809,7 @@
             "reasoning_return_mechanism": null
         },
         "scrape_metadata": {
-            "last_update_datetime": "2026-11-30 07:14:16",
+            "last_update_datetime": "2026-12-01 15:09:49",
             "source": "openrouter",
             "source_url": "https://openrouter.ai/api/frontend/v1/catalog/models"
         }
