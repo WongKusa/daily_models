@@ -203,28 +203,26 @@
             "output": 131072
         },
         "pricing": {
-            "input": "0.0000008",
-            "output": "0.0000025",
-            "input_cache_read": "0.00000003",
+            "input": "0.000000595",
+            "output": "0.000001855",
+            "input_cache_read": "0.0000000299999",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "max_tokens",
             "temperature",
             "top_p",
-            "top_k",
             "stop",
-            "max_tokens",
-            "logit_bias",
             "frequency_penalty",
             "presence_penalty",
+            "seed",
+            "top_k",
             "repetition_penalty",
             "response_format",
             "structured_outputs",
             "tools",
-            "logprobs",
-            "top_logprobs",
             "tool_choice"
         ]
     },
@@ -6965,9 +6963,9 @@
             "output": 393216
         },
         "pricing": {
-            "input": "0.0000004225",
-            "output": "0.000000845",
-            "input_cache_read": "0.000000035",
+            "input": "0.00000025012",
+            "output": "0.00000050024",
+            "input_cache_read": "0.00000002072",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7001,25 +6999,27 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 131072
+            "output": 384000
         },
         "pricing": {
-            "input": "0.00000005558",
-            "output": "0.00000011116",
-            "input_cache_read": "0.000000011116",
+            "input": "0.0000000322",
+            "output": "0.0000000644",
+            "input_cache_read": "0.00000000644",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "response_format",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs",
+            "structured_outputs",
+            "max_tokens",
             "temperature",
             "top_p",
-            "max_tokens",
-            "stop",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
+            "stop"
         ]
     },
     "kimi-k2.6": {
@@ -7202,7 +7202,7 @@
         "name": "Gemma 4 31B",
         "author": "google",
         "reasoning": true,
-        "tool_call": false,
+        "tool_call": true,
         "release_date": null,
         "modalities": {
             "input": [
@@ -7216,22 +7216,30 @@
         },
         "limit": {
             "context": 262144,
-            "output": 65024
+            "output": 65536
         },
         "pricing": {
-            "input": "0.0000001",
-            "output": "0.00000034",
-            "input_cache_read": "0.0000001",
+            "input": "0.000000072",
+            "output": "0.000000222",
+            "input_cache_read": "0.0000000072",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "temperature",
             "max_tokens",
+            "temperature",
+            "top_p",
             "stop",
+            "frequency_penalty",
+            "presence_penalty",
             "seed",
-            "top_p"
+            "top_k",
+            "repetition_penalty",
+            "response_format",
+            "tools",
+            "tool_choice",
+            "structured_outputs"
         ]
     },
     "qwen3.6-plus": {
@@ -9025,47 +9033,6 @@
             "tools",
             "tool_choice",
             "verbosity"
-        ]
-    },
-    "devstral-2512": {
-        "oid": "mistralai/devstral-2512",
-        "hf_slug": "mistralai/Devstral-2-123B-Instruct-2512",
-        "name": "Devstral 2 2512",
-        "author": "mistralai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": 262144
-        },
-        "pricing": {
-            "input": "0.0000004",
-            "output": "0.000002",
-            "input_cache_read": "0.00000004",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
         ]
     },
     "relace-search": {
@@ -12856,47 +12823,6 @@
             "web_search_options"
         ]
     },
-    "mistral-saba": {
-        "oid": "mistralai/mistral-saba",
-        "hf_slug": "",
-        "name": "Saba",
-        "author": "mistralai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 32768,
-            "output": null
-        },
-        "pricing": {
-            "input": "0.0000002",
-            "output": "0.0000006",
-            "input_cache_read": "0.00000002",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
-        ]
-    },
     "aion-rp-llama-3.1-8b": {
         "oid": "aion-labs/aion-rp-llama-3.1-8b",
         "hf_slug": "aion-labs/Aion-RP-Llama-3.1-8B",
@@ -13412,47 +13338,6 @@
             "top_logprobs",
             "top_p",
             "web_search_options"
-        ]
-    },
-    "mistral-large-2407": {
-        "oid": "mistralai/mistral-large-2407",
-        "hf_slug": "mistralai/Mistral-Large-Instruct-2407",
-        "name": "Mistral Large 2407",
-        "author": "mistralai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 131072,
-            "output": null
-        },
-        "pricing": {
-            "input": "0.000002",
-            "output": "0.000006",
-            "input_cache_read": "0.0000002",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
         ]
     },
     "qwen-2.5-coder-32b-it": {
@@ -14142,174 +14027,6 @@
             "structured_outputs"
         ]
     },
-    "mixtral-8x22b-it": {
-        "oid": "mistralai/mixtral-8x22b-instruct",
-        "hf_slug": "mistralai/Mixtral-8x22B-Instruct-v0.1",
-        "name": "Mixtral 8x22B Instruct",
-        "author": "mistralai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 65536,
-            "output": null
-        },
-        "pricing": {
-            "input": "0.000002",
-            "output": "0.000006",
-            "input_cache_read": "0.0000002",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
-        ]
-    },
-    "mistral-large": {
-        "oid": "mistralai/mistral-large",
-        "hf_slug": null,
-        "name": "Mistral Large",
-        "author": "mistralai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 128000,
-            "output": null
-        },
-        "pricing": {
-            "input": "0.000002",
-            "output": "0.000006",
-            "input_cache_read": "0.0000002",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
-        ]
-    },
-    "gpt-3.5-turbo-0613": {
-        "oid": "openai/gpt-3.5-turbo-0613",
-        "hf_slug": null,
-        "name": "GPT-3.5 Turbo (older v0613)",
-        "author": "openai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 4095,
-            "output": 4096
-        },
-        "pricing": {
-            "input": "0.000001",
-            "output": "0.000002",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
-            "tools",
-            "tool_choice",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "logit_bias",
-            "logprobs",
-            "top_logprobs",
-            "response_format",
-            "structured_outputs"
-        ]
-    },
-    "gpt-3.5-turbo-16k": {
-        "oid": "openai/gpt-3.5-turbo-16k",
-        "hf_slug": null,
-        "name": "GPT-3.5 Turbo 16k",
-        "author": "openai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 16385,
-            "output": 4096
-        },
-        "pricing": {
-            "input": "0.000003",
-            "output": "0.000004",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
-            "tools",
-            "tool_choice",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "logit_bias",
-            "logprobs",
-            "top_logprobs",
-            "response_format",
-            "structured_outputs"
-        ]
-    },
     "mythomax-l2-13b": {
         "oid": "gryphe/mythomax-l2-13b",
         "hf_slug": "Gryphe/MythoMax-L2-13b",
@@ -14350,48 +14067,6 @@
             "logprobs",
             "top_logprobs",
             "structured_outputs"
-        ]
-    },
-    "gpt-4": {
-        "oid": "openai/gpt-4",
-        "hf_slug": null,
-        "name": "GPT-4",
-        "author": "openai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 8191,
-            "output": 4096
-        },
-        "pricing": {
-            "input": "0.00003",
-            "output": "0.00006",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
-            "tools",
-            "tool_choice",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "logit_bias",
-            "logprobs",
-            "top_logprobs",
-            "response_format"
         ]
     }
 }
