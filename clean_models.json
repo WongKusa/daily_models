@@ -1,4 +1,60 @@
 {
+    "scribe-v3-live": {
+        "oid": "elevenlabs/scribe-v3-live",
+        "hf_slug": null,
+        "name": "Scribe v3 Live",
+        "author": "elevenlabs",
+        "reasoning": false,
+        "tool_call": false,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "audio"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 0,
+            "output": null
+        },
+        "pricing": {
+            "input": "0.22",
+            "output": "0",
+            "input_cache_read": null,
+            "input_cache_write": null
+        },
+        "supported_parameters": []
+    },
+    "scribe-v2-realtime": {
+        "oid": "elevenlabs/scribe-v2-realtime",
+        "hf_slug": null,
+        "name": "Scribe v2 Realtime",
+        "author": "elevenlabs",
+        "reasoning": false,
+        "tool_call": false,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "audio"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 0,
+            "output": null
+        },
+        "pricing": {
+            "input": "0.22",
+            "output": "0",
+            "input_cache_read": null,
+            "input_cache_write": null
+        },
+        "supported_parameters": []
+    },
     "qwen4-35b-a3b": {
         "oid": "qwen/qwen4-35b-a3b",
         "hf_slug": "Qwen/Qwen4-35B-A3B",
@@ -217,7 +273,7 @@
         "pricing": {
             "input": "0.000000765",
             "output": "0.000002385",
-            "input_cache_read": "0.0000000294525",
+            "input_cache_read": "0.0000000256275",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -531,7 +587,7 @@
         "pricing": {
             "input": "0.0000000241",
             "output": "0.0000000965",
-            "input_cache_read": "0.000000006989",
+            "input_cache_read": "0.0000000113993",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -2099,23 +2155,29 @@
             "output": 131072
         },
         "pricing": {
-            "input": "0.00000013125",
-            "output": "0.000000525",
-            "input_cache_read": "0.000000013125",
+            "input": "0.00000012",
+            "output": "0.00000048",
+            "input_cache_read": "0.00000003",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
             "frequency_penalty",
+            "logit_bias",
+            "max_tokens",
+            "min_p",
             "presence_penalty",
+            "repetition_penalty",
+            "seed",
+            "stop",
+            "temperature",
             "top_k",
+            "top_p",
+            "response_format",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "structured_outputs"
         ]
     },
     "deepseek-v4.1-flash-1017": {
@@ -3407,27 +3469,24 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 65536
+            "output": 131072
         },
         "pricing": {
-            "input": "0.0000001",
-            "output": "0.0000002772",
+            "input": "0.00000014",
+            "output": "0.00000028",
             "input_cache_read": "0.0000000028",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "max_tokens",
             "temperature",
             "top_p",
-            "top_k",
+            "stop",
             "frequency_penalty",
             "presence_penalty",
-            "repetition_penalty",
-            "stop",
-            "seed",
-            "max_tokens",
-            "response_format",
+            "top_k",
             "structured_outputs",
             "tools",
             "tool_choice",
@@ -4819,9 +4878,9 @@
             "output": 393216
         },
         "pricing": {
-            "input": "0.0000001247",
-            "output": "0.0000044",
-            "input_cache_read": "0.00000012",
+            "input": "0.00000054912",
+            "output": "0.00000164736",
+            "input_cache_read": "0.000000017472",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -4829,17 +4888,12 @@
             "include_reasoning",
             "temperature",
             "top_p",
-            "top_k",
-            "min_p",
-            "stop",
             "max_tokens",
-            "logit_bias",
-            "frequency_penalty",
-            "presence_penalty",
-            "repetition_penalty",
+            "stop",
+            "response_format",
+            "structured_outputs",
             "tools",
-            "tool_choice",
-            "response_format"
+            "tool_choice"
         ]
     },
     "grok-4.6": {
@@ -5667,7 +5721,7 @@
             "input": "0.0000001",
             "output": "0.0000006",
             "input_cache_read": "0.00000001",
-            "input_cache_write": null
+            "input_cache_write": "0.000000125"
         },
         "supported_parameters": [
             "reasoning",
@@ -5707,7 +5761,7 @@
             "input": "0.0000001",
             "output": "0.0000006",
             "input_cache_read": "0.00000001",
-            "input_cache_write": null
+            "input_cache_write": "0.000000125"
         },
         "supported_parameters": [
             "reasoning",
@@ -5747,7 +5801,7 @@
             "input": "0.000001",
             "output": "0.000006",
             "input_cache_read": "0.0000001",
-            "input_cache_write": null
+            "input_cache_write": "0.00000125"
         },
         "supported_parameters": [
             "reasoning",
@@ -5787,7 +5841,7 @@
             "input": "0.000001",
             "output": "0.000006",
             "input_cache_read": "0.0000001",
-            "input_cache_write": null
+            "input_cache_write": "0.00000125"
         },
         "supported_parameters": [
             "reasoning",
@@ -5996,46 +6050,6 @@
             "response_format",
             "tools",
             "tool_choice"
-        ]
-    },
-    "hy3": {
-        "oid": "tencent/hy3",
-        "hf_slug": "tencent/Hy3",
-        "name": "Hy3",
-        "author": "tencent",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": 128000
-        },
-        "pricing": {
-            "input": "0.000000132",
-            "output": "0.000000528",
-            "input_cache_read": "0.000000033",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "temperature",
-            "stop",
-            "max_completion_tokens",
-            "reasoning_effort",
-            "max_tokens",
-            "response_format",
-            "tools",
-            "tool_choice",
-            "structured_outputs"
         ]
     },
     "claude-sonnet-5": {
@@ -7047,9 +7061,9 @@
             "output": 393216
         },
         "pricing": {
-            "input": "0.00000081796",
-            "output": "0.00000163592",
-            "input_cache_read": "0.00000006776",
+            "input": "0.00000072346",
+            "output": "0.0000015087",
+            "input_cache_read": "0.00000021",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7057,12 +7071,17 @@
             "include_reasoning",
             "temperature",
             "top_p",
-            "max_tokens",
+            "top_k",
+            "min_p",
             "stop",
-            "response_format",
-            "structured_outputs",
+            "max_tokens",
+            "logit_bias",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "response_format"
         ]
     },
     "deepseek-v4-flash": {
@@ -7083,25 +7102,27 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 131072
+            "output": 384000
         },
         "pricing": {
-            "input": "0.00000006986",
-            "output": "0.00000013972",
-            "input_cache_read": "0.000000013972",
+            "input": "0.00000006916",
+            "output": "0.00000013832",
+            "input_cache_read": "0.000000013832",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "response_format",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs",
+            "structured_outputs",
+            "max_tokens",
             "temperature",
             "top_p",
-            "max_tokens",
-            "stop",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
+            "stop"
         ]
     },
     "kimi-k2.6": {
@@ -7208,7 +7229,7 @@
         "pricing": {
             "input": "0.00000094",
             "output": "0.00000295",
-            "input_cache_read": "0.000000141",
+            "input_cache_read": "0.00000017014",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7254,9 +7275,9 @@
             "output": 65536
         },
         "pricing": {
-            "input": "0.0000000433",
-            "output": "0.000000159",
-            "input_cache_read": "0.000000011691",
+            "input": "0.000000032",
+            "output": "0.000000117",
+            "input_cache_read": "0.00000000864",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -8124,7 +8145,7 @@
         "pricing": {
             "input": "0.00000018",
             "output": "0.0000015",
-            "input_cache_read": "0.000000018",
+            "input_cache_read": "0.000000045",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -9418,26 +9439,25 @@
         },
         "limit": {
             "context": 262144,
-            "output": 262144
+            "output": null
         },
         "pricing": {
             "input": "0.0000005",
             "output": "0.0000015",
-            "input_cache_read": "0.00000005",
+            "input_cache_read": null,
             "input_cache_write": null
         },
         "supported_parameters": [
             "max_tokens",
             "temperature",
             "top_p",
+            "top_k",
             "stop",
-            "frequency_penalty",
-            "presence_penalty",
             "seed",
-            "response_format",
-            "structured_outputs",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "response_format",
+            "structured_outputs"
         ]
     },
     "deepseek-v3.2": {
@@ -10509,46 +10529,6 @@
             "response_format"
         ]
     },
-    "gpt-5-pro": {
-        "oid": "openai/gpt-5-pro",
-        "hf_slug": "",
-        "name": "GPT-5 Pro",
-        "author": "openai",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "image",
-                "text",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 400000,
-            "output": 128000
-        },
-        "pricing": {
-            "input": "0.000015",
-            "output": "0.00012",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "structured_outputs",
-            "response_format",
-            "seed",
-            "max_tokens",
-            "tools",
-            "tool_choice",
-            "verbosity"
-        ]
-    },
     "glm-4.6": {
         "oid": "z-ai/glm-4.6",
         "hf_slug": "zai-org/GLM-4.6",
@@ -11094,7 +11074,7 @@
     "gpt-5-mini": {
         "oid": "openai/gpt-5-mini",
         "hf_slug": "",
-        "name": "GPT-5 Mini (batch)",
+        "name": "GPT-5 Mini",
         "author": "openai",
         "reasoning": true,
         "tool_call": true,
@@ -11111,30 +11091,30 @@
         },
         "limit": {
             "context": 400000,
-            "output": 128000
+            "output": null
         },
         "pricing": {
-            "input": "0.000000125",
-            "output": "0.000001",
-            "input_cache_read": "0.0000000125",
+            "input": "0.00000025",
+            "output": "0.000002",
+            "input_cache_read": "0.00000003",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "structured_outputs",
-            "response_format",
-            "seed",
-            "max_tokens",
+            "max_completion_tokens",
             "tools",
             "tool_choice",
+            "seed",
+            "response_format",
+            "structured_outputs",
             "verbosity"
         ]
     },
     "gpt-5-nano": {
         "oid": "openai/gpt-5-nano",
         "hf_slug": "",
-        "name": "GPT-5 Nano (batch)",
+        "name": "GPT-5 Nano",
         "author": "openai",
         "reasoning": true,
         "tool_call": true,
@@ -11151,23 +11131,23 @@
         },
         "limit": {
             "context": 400000,
-            "output": 128000
+            "output": null
         },
         "pricing": {
-            "input": "0.000000025",
-            "output": "0.0000002",
-            "input_cache_read": "0.0000000025",
+            "input": "0.00000005",
+            "output": "0.0000004",
+            "input_cache_read": "0.00000001",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "structured_outputs",
-            "response_format",
-            "seed",
-            "max_tokens",
+            "max_completion_tokens",
             "tools",
             "tool_choice",
+            "seed",
+            "response_format",
+            "structured_outputs",
             "verbosity"
         ]
     },
@@ -11867,45 +11847,6 @@
             "response_format"
         ]
     },
-    "o3-pro": {
-        "oid": "openai/o3-pro",
-        "hf_slug": "",
-        "name": "o3 Pro",
-        "author": "openai",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "file",
-                "image"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 200000,
-            "output": 100000
-        },
-        "pricing": {
-            "input": "0.00002",
-            "output": "0.00008",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "structured_outputs",
-            "response_format",
-            "seed",
-            "max_tokens",
-            "tools",
-            "tool_choice"
-        ]
-    },
     "gemini-2.5-pro-preview": {
         "oid": "google/gemini-2.5-pro-preview",
         "hf_slug": "",
@@ -12170,45 +12111,6 @@
             "structured_outputs",
             "logit_bias",
             "response_format"
-        ]
-    },
-    "o3": {
-        "oid": "openai/o3",
-        "hf_slug": "",
-        "name": "o3",
-        "author": "openai",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "image",
-                "text",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 200000,
-            "output": 100000
-        },
-        "pricing": {
-            "input": "0.000002",
-            "output": "0.000008",
-            "input_cache_read": "0.0000005",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "structured_outputs",
-            "response_format",
-            "seed",
-            "max_tokens",
-            "tools",
-            "tool_choice"
         ]
     },
     "gpt-4.1": {
@@ -13733,6 +13635,42 @@
             "web_search_options"
         ]
     },
+    "llama-3.1-70b-it": {
+        "oid": "meta-llama/llama-3.1-70b-instruct",
+        "hf_slug": "meta-llama/Meta-Llama-3.1-70B-Instruct",
+        "name": "Llama 3.1 70B Instruct",
+        "author": "meta-llama",
+        "reasoning": false,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 131072,
+            "output": 8192
+        },
+        "pricing": {
+            "input": "0.00000072",
+            "output": "0.00000072",
+            "input_cache_read": null,
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "top_k",
+            "stop",
+            "tools",
+            "tool_choice"
+        ]
+    },
     "llama-3.1-8b-it": {
         "oid": "meta-llama/llama-3.1-8b-instruct",
         "hf_slug": "meta-llama/Meta-Llama-3.1-8B-Instruct",
@@ -13772,42 +13710,6 @@
             "min_p",
             "logit_bias",
             "response_format"
-        ]
-    },
-    "llama-3.1-70b-it": {
-        "oid": "meta-llama/llama-3.1-70b-instruct",
-        "hf_slug": "meta-llama/Meta-Llama-3.1-70B-Instruct",
-        "name": "Llama 3.1 70B Instruct",
-        "author": "meta-llama",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 131072,
-            "output": 8192
-        },
-        "pricing": {
-            "input": "0.00000072",
-            "output": "0.00000072",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "top_k",
-            "stop",
-            "tools",
-            "tool_choice"
         ]
     },
     "mistral-nemo": {
@@ -13853,10 +13755,10 @@
             "tool_choice"
         ]
     },
-    "gpt-4o-mini-2024-07-18": {
-        "oid": "openai/gpt-4o-mini-2024-07-18",
+    "gpt-4o-mini": {
+        "oid": "openai/gpt-4o-mini",
         "hf_slug": null,
-        "name": "GPT-4o-mini (2024-07-18)",
+        "name": "GPT-4o-mini",
         "author": "openai",
         "reasoning": false,
         "tool_call": true,
@@ -13900,10 +13802,10 @@
             "web_search_options"
         ]
     },
-    "gpt-4o-mini": {
-        "oid": "openai/gpt-4o-mini",
+    "gpt-4o-mini-2024-07-18": {
+        "oid": "openai/gpt-4o-mini-2024-07-18",
         "hf_slug": null,
-        "name": "GPT-4o-mini",
+        "name": "GPT-4o-mini (2024-07-18)",
         "author": "openai",
         "reasoning": false,
         "tool_call": true,
