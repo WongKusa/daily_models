@@ -1,4 +1,49 @@
 {
+    "deepseek-v4.1-flash-1214": {
+        "oid": "deepseek/deepseek-v4.1-flash-1214",
+        "hf_slug": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "author": "deepseek",
+        "reasoning": true,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 1048576,
+            "output": 393216
+        },
+        "pricing": {
+            "input": "0.00000015",
+            "output": "0.0000006",
+            "input_cache_read": "0.000000003",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "logprobs",
+            "top_logprobs",
+            "tools",
+            "tool_choice",
+            "response_format",
+            "strict_tool_schemas",
+            "structured_outputs"
+        ]
+    },
     "gpt-6.3-astra": {
         "oid": "openai/gpt-6.3-astra",
         "hf_slug": null,
@@ -2223,32 +2268,28 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 131072
+            "output": 1048576
         },
         "pricing": {
-            "input": "0.0000001",
-            "output": "0.0000004",
-            "input_cache_read": "0.00000004",
+            "input": "0.00000009",
+            "output": "0.00000045",
+            "input_cache_read": "0.0000000075",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "frequency_penalty",
-            "logit_bias",
             "max_tokens",
-            "min_p",
+            "temperature",
             "presence_penalty",
             "repetition_penalty",
-            "seed",
+            "frequency_penalty",
             "stop",
-            "temperature",
-            "top_k",
             "top_p",
-            "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "structured_outputs"
+            "response_format"
         ]
     },
     "deepseek-v4.1-flash-1017": {
@@ -5028,30 +5069,26 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 65536
+            "output": 1048576
         },
         "pricing": {
             "input": "0.00000002",
-            "output": "0.000000096",
-            "input_cache_read": "0.00000001",
+            "output": "0.00000009",
+            "input_cache_read": "0.000000005",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "max_tokens",
             "temperature",
-            "top_p",
-            "top_k",
-            "frequency_penalty",
             "presence_penalty",
             "repetition_penalty",
+            "frequency_penalty",
             "stop",
-            "seed",
-            "max_tokens",
+            "top_p",
             "response_format",
             "structured_outputs",
-            "logprobs",
-            "top_logprobs",
             "tools",
             "tool_choice"
         ]
@@ -5137,7 +5174,7 @@
     "muse-glimmer-30b": {
         "oid": "meta/muse-glimmer-30b",
         "hf_slug": "meta-models/Muse-Glimmer-30B",
-        "name": "Muse Glimmer 30B",
+        "name": "Muse Glimmer 30B (batch)",
         "author": "meta",
         "reasoning": true,
         "tool_call": true,
@@ -5153,12 +5190,12 @@
         },
         "limit": {
             "context": 131072,
-            "output": 131072
+            "output": 16384
         },
         "pricing": {
-            "input": "0.00000025",
-            "output": "0.0000011",
-            "input_cache_read": "0.00000003",
+            "input": "0.00000024",
+            "output": "0.00000096",
+            "input_cache_read": "0.000000032",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -5166,14 +5203,19 @@
             "include_reasoning",
             "max_tokens",
             "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
             "presence_penalty",
             "repetition_penalty",
-            "frequency_penalty",
-            "stop",
-            "top_p",
+            "top_k",
+            "seed",
+            "min_p",
             "structured_outputs",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "response_format",
+            "logit_bias"
         ]
     },
     "muse-spark-1.2": {
@@ -6376,7 +6418,7 @@
     "qwen3.7-plus": {
         "oid": "qwen/qwen3.7-plus",
         "hf_slug": null,
-        "name": "Qwen3.7 Plus (batch)",
+        "name": "Qwen3.7 Plus",
         "author": "qwen",
         "reasoning": true,
         "tool_call": true,
@@ -6391,14 +6433,14 @@
             ]
         },
         "limit": {
-            "context": 262144,
+            "context": 1000000,
             "output": 131072
         },
         "pricing": {
-            "input": "0.00000023",
-            "output": "0.00000092",
-            "input_cache_read": null,
-            "input_cache_write": null
+            "input": "0.00000032",
+            "output": "0.00000128",
+            "input_cache_read": "0.000000064",
+            "input_cache_write": "0.0000004"
         },
         "supported_parameters": [
             "reasoning",
@@ -7132,9 +7174,9 @@
             "output": 393216
         },
         "pricing": {
-            "input": "0.00000020787",
-            "output": "0.00000041574",
-            "input_cache_read": "0.00000001722",
+            "input": "0.00000081128",
+            "output": "0.0000015534",
+            "input_cache_read": "0.0000002",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7142,12 +7184,17 @@
             "include_reasoning",
             "temperature",
             "top_p",
-            "max_tokens",
+            "top_k",
+            "min_p",
             "stop",
-            "response_format",
-            "structured_outputs",
+            "max_tokens",
+            "logit_bias",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "response_format"
         ]
     },
     "deepseek-v4-flash": {
@@ -7171,22 +7218,31 @@
             "output": 131072
         },
         "pricing": {
-            "input": "0.00000002786",
-            "output": "0.00000005572",
-            "input_cache_read": "0.000000005572",
+            "input": "0.00000007",
+            "output": "0.00000014",
+            "input_cache_read": "0.000000014",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "max_tokens",
             "temperature",
             "top_p",
-            "max_tokens",
             "stop",
-            "response_format",
+            "frequency_penalty",
+            "presence_penalty",
+            "top_k",
+            "seed",
             "structured_outputs",
+            "response_format",
+            "parallel_tool_calls",
+            "reasoning_effort",
+            "repetition_penalty",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "kimi-k2.6": {
@@ -7273,7 +7329,7 @@
     "glm-5.1": {
         "oid": "z-ai/glm-5.1",
         "hf_slug": "zai-org/GLM-5.1",
-        "name": "GLM 5.1 (TEE)",
+        "name": "GLM 5.1",
         "author": "z-ai",
         "reasoning": true,
         "tool_call": true,
@@ -7287,7 +7343,7 @@
             ]
         },
         "limit": {
-            "context": 202752,
+            "context": 204800,
             "output": 65535
         },
         "pricing": {
@@ -7311,9 +7367,7 @@
             "structured_outputs",
             "tools",
             "tool_choice",
-            "response_format",
-            "logprobs",
-            "top_logprobs"
+            "response_format"
         ]
     },
     "gemma-4-26b-a4b-it": {
