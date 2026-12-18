@@ -1,4 +1,120 @@
 {
+    "inworld-stt-1": {
+        "oid": "inworld-ai/inworld-stt-1",
+        "hf_slug": null,
+        "name": "Inworld STT-1",
+        "author": "inworld-ai",
+        "reasoning": false,
+        "tool_call": false,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "audio"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 0,
+            "output": null
+        },
+        "pricing": {
+            "input": "0.1",
+            "output": "0",
+            "input_cache_read": null,
+            "input_cache_write": null
+        },
+        "supported_parameters": []
+    },
+    "mistral-5-nano": {
+        "oid": "mistralai/mistral-5-nano",
+        "hf_slug": null,
+        "name": "Mistral 5 Nano",
+        "author": "mistralai",
+        "reasoning": true,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 1048576,
+            "output": 262144
+        },
+        "pricing": {
+            "input": "0.000000042",
+            "output": "0.00000012",
+            "input_cache_read": "0.000000005",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "seed",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
+        ]
+    },
+    "mistral-5-flash": {
+        "oid": "mistralai/mistral-5-flash",
+        "hf_slug": null,
+        "name": "Mistral 5 Flash",
+        "author": "mistralai",
+        "reasoning": true,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 1048576,
+            "output": 262144
+        },
+        "pricing": {
+            "input": "0.000000084",
+            "output": "0.00000024",
+            "input_cache_read": "0.00000001",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "seed",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
+        ]
+    },
     "juice-1": {
         "oid": "juice/juice-1",
         "hf_slug": null,
@@ -28,60 +144,13 @@
         },
         "supported_parameters": []
     },
-    "qwen3.8-flash-next": {
-        "oid": "qwen/qwen3.8-flash-next",
-        "hf_slug": "Qwen/Qwen3.8-Flash-Next",
-        "name": "Qwen3.8 Flash Next",
-        "author": "qwen",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image",
-                "video"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": 32768
-        },
-        "pricing": {
-            "input": "0.00000015",
-            "output": "0.0000005",
-            "input_cache_read": "0.00000003",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "repetition_penalty",
-            "top_k",
-            "min_p",
-            "seed",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
-        ]
-    },
     "deepseek-v4.1-flash-1214": {
         "oid": "deepseek/deepseek-v4.1-flash-1214",
         "hf_slug": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "name": "DeepSeek V4.1 Flash 1214 (batch)",
+        "name": "DeepSeek V4.1 Flash 1214 (TEE)",
         "author": "deepseek",
         "reasoning": true,
-        "tool_call": false,
+        "tool_call": true,
         "release_date": null,
         "modalities": {
             "input": [
@@ -94,25 +163,24 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 384000
+            "output": null
         },
         "pricing": {
-            "input": "0.00000005",
-            "output": "0.00000015",
-            "input_cache_read": "0",
+            "input": "0.0000006",
+            "output": "0.00000145",
+            "input_cache_read": "0.00000001",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "frequency_penalty",
             "max_tokens",
-            "presence_penalty",
-            "seed",
-            "stop",
-            "temperature",
-            "top_k",
-            "top_p"
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "gpt-6.3-astra": {
@@ -279,9 +347,9 @@
             "output": 65536
         },
         "pricing": {
-            "input": "0.000000029",
-            "output": "0.000000175",
-            "input_cache_read": "0.00000000145",
+            "input": "0.000000036",
+            "output": "0.00000022",
+            "input_cache_read": "0.0000000018",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -379,8 +447,8 @@
             ]
         },
         "limit": {
-            "context": 1000000,
-            "output": 524288
+            "context": 1048576,
+            "output": null
         },
         "pricing": {
             "input": "0.0000008",
@@ -394,10 +462,18 @@
             "max_tokens",
             "temperature",
             "top_p",
-            "tools",
-            "tool_choice",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "top_k",
+            "repetition_penalty",
+            "logit_bias",
+            "logprobs",
+            "top_logprobs",
             "response_format",
-            "reasoning_effort"
+            "structured_outputs",
+            "tools",
+            "tool_choice"
         ]
     },
     "glm-5.4": {
@@ -454,7 +530,7 @@
     "ergo-1.0": {
         "oid": "amazon/ergo-1.0",
         "hf_slug": "Amazon-FMR/Ergo",
-        "name": "Amazon Ergo",
+        "name": "Amazon Ergo (TEE)",
         "author": "amazon",
         "reasoning": true,
         "tool_call": true,
@@ -472,9 +548,9 @@
             "output": 131072
         },
         "pricing": {
-            "input": "0.0000006375",
-            "output": "0.0000019875",
-            "input_cache_read": "0.00000002135625",
+            "input": "0.00000085",
+            "output": "0.00000265",
+            "input_cache_read": "0.000000028475",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -492,7 +568,9 @@
             "response_format",
             "structured_outputs",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "step-5": {
@@ -769,7 +847,7 @@
     "inkling-2-mini": {
         "oid": "thinkingmachines/inkling-2-mini",
         "hf_slug": "thinkingmachines/Inkling-2-Mini",
-        "name": "Inkling 2 Mini",
+        "name": "Inkling 2 Mini (TEE)",
         "author": "thinkingmachines",
         "reasoning": true,
         "tool_call": true,
@@ -784,13 +862,13 @@
             ]
         },
         "limit": {
-            "context": 1048576,
+            "context": 262144,
             "output": 65536
         },
         "pricing": {
-            "input": "0.0000000241",
-            "output": "0.0000000965",
-            "input_cache_read": "0.0000000113993",
+            "input": "0.00000006",
+            "output": "0.00000024",
+            "input_cache_read": "0.00000002838",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -808,7 +886,9 @@
             "response_format",
             "structured_outputs",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "daisyrose-27b": {
@@ -833,9 +913,9 @@
             "output": null
         },
         "pricing": {
-            "input": "0.00000015",
-            "output": "0.000001875",
-            "input_cache_read": "0.0000000375",
+            "input": "0.0000002",
+            "output": "0.0000025",
+            "input_cache_read": "0.00000005",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -2506,7 +2586,7 @@
         "name": "Beam 1.0 501B A23B",
         "author": "reflection",
         "reasoning": true,
-        "tool_call": false,
+        "tool_call": true,
         "release_date": null,
         "modalities": {
             "input": [
@@ -2533,7 +2613,10 @@
             "temperature",
             "top_p",
             "top_k",
-            "max_tokens"
+            "max_tokens",
+            "tools",
+            "tool_choice",
+            "structured_outputs"
         ]
     },
     "ternary-bonsai-2-9b": {
@@ -4275,49 +4358,6 @@
             "stop"
         ]
     },
-    "muse-spark-1.3-contributor": {
-        "oid": "meta/muse-spark-1.3-contributor",
-        "hf_slug": null,
-        "name": "Muse Spark 1.3 Contributor",
-        "author": "meta",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image",
-                "video",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 1048576,
-            "output": null
-        },
-        "pricing": {
-            "input": "0.0000001",
-            "output": "0.0000002",
-            "input_cache_read": "0.000000002",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "max_tokens",
-            "repetition_penalty",
-            "top_k",
-            "temperature",
-            "top_p",
-            "tools",
-            "tool_choice",
-            "structured_outputs",
-            "response_format"
-        ]
-    },
     "muse-spark-1.3": {
         "oid": "meta/muse-spark-1.3",
         "hf_slug": null,
@@ -4584,49 +4624,6 @@
             "logprobs",
             "top_logprobs",
             "structured_outputs"
-        ]
-    },
-    "muse-spark-1.2-contributor": {
-        "oid": "meta/muse-spark-1.2-contributor",
-        "hf_slug": null,
-        "name": "Muse Spark 1.2 Contributor",
-        "author": "meta",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image",
-                "video",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 1048576,
-            "output": null
-        },
-        "pricing": {
-            "input": "0.0000001",
-            "output": "0.0000002",
-            "input_cache_read": "0.000000002",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "max_tokens",
-            "repetition_penalty",
-            "top_k",
-            "temperature",
-            "top_p",
-            "tools",
-            "tool_choice",
-            "structured_outputs",
-            "response_format"
         ]
     },
     "deepseek-v4-flash-vision-exp": {
@@ -7099,7 +7096,7 @@
     "qwen3.6-27b": {
         "oid": "qwen/qwen3.6-27b",
         "hf_slug": "Qwen/Qwen3.6-27B",
-        "name": "Qwen3.6 27B",
+        "name": "Qwen3.6 27B (TEE)",
         "author": "qwen",
         "reasoning": true,
         "tool_call": true,
@@ -7119,9 +7116,9 @@
             "output": 65536
         },
         "pricing": {
-            "input": "0.000000249",
-            "output": "0.00000243",
-            "input_cache_read": "0.00000009462",
+            "input": "0.00000031",
+            "output": "0.00000304",
+            "input_cache_read": "0.0000001178",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7139,7 +7136,9 @@
             "structured_outputs",
             "tools",
             "tool_choice",
-            "response_format"
+            "response_format",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "gpt-5.5-pro": {
@@ -7442,7 +7441,7 @@
     "gemma-4-26b-a4b-it": {
         "oid": "google/gemma-4-26b-a4b-it",
         "hf_slug": "google/gemma-4-26B-A4B-it",
-        "name": "Gemma 4 26B A4B ",
+        "name": "Gemma 4 26B A4B  (TEE)",
         "author": "google",
         "reasoning": true,
         "tool_call": true,
@@ -7462,9 +7461,9 @@
             "output": 65536
         },
         "pricing": {
-            "input": "0.000000032",
-            "output": "0.000000117",
-            "input_cache_read": "0.00000000864",
+            "input": "0.00000004",
+            "output": "0.000000146",
+            "input_cache_read": "0.0000000108",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7482,13 +7481,15 @@
             "response_format",
             "structured_outputs",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "gemma-4-31b-it": {
         "oid": "google/gemma-4-31b-it",
         "hf_slug": "google/gemma-4-31B-it",
-        "name": "Gemma 4 31B",
+        "name": "Gemma 4 31B (TEE)",
         "author": "google",
         "reasoning": true,
         "tool_call": true,
@@ -7504,13 +7505,13 @@
             ]
         },
         "limit": {
-            "context": 262144,
+            "context": 131072,
             "output": 65536
         },
         "pricing": {
-            "input": "0.000000096",
-            "output": "0.000000296",
-            "input_cache_read": "0.00000005664",
+            "input": "0.00000012",
+            "output": "0.00000037",
+            "input_cache_read": "0.0000000708",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7528,7 +7529,9 @@
             "response_format",
             "tools",
             "tool_choice",
-            "structured_outputs"
+            "structured_outputs",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "qwen3.6-plus": {
@@ -8310,7 +8313,7 @@
     "qwen3.5-27b": {
         "oid": "qwen/qwen3.5-27b",
         "hf_slug": "Qwen/Qwen3.5-27B",
-        "name": "Qwen3.5-27B",
+        "name": "Qwen3.5-27B (TEE)",
         "author": "qwen",
         "reasoning": true,
         "tool_call": true,
@@ -8330,9 +8333,9 @@
             "output": 262144
         },
         "pricing": {
-            "input": "0.00000018",
-            "output": "0.0000015",
-            "input_cache_read": "0.000000045",
+            "input": "0.000000225",
+            "output": "0.00000188",
+            "input_cache_read": "0.00000005625",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -8350,7 +8353,9 @@
             "response_format",
             "structured_outputs",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "qwen3.5-122b-a10b": {
@@ -13652,47 +13657,6 @@
             "response_format"
         ]
     },
-    "command-r-08-2024": {
-        "oid": "cohere/command-r-08-2024",
-        "hf_slug": "CohereLabs/c4ai-command-r-08-2024",
-        "name": "Command R (08-2024)",
-        "author": "cohere",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 128000,
-            "output": 4000
-        },
-        "pricing": {
-            "input": "0.00000015",
-            "output": "0.0000006",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "top_k",
-            "seed",
-            "structured_outputs",
-            "response_format",
-            "tools",
-            "tool_choice"
-        ]
-    },
     "command-r-plus-08-2024": {
         "oid": "cohere/command-r-plus-08-2024",
         "hf_slug": "CohereLabs/c4ai-command-r-plus-08-2024",
@@ -13716,6 +13680,47 @@
         "pricing": {
             "input": "0.0000025",
             "output": "0.00001",
+            "input_cache_read": null,
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "top_k",
+            "seed",
+            "structured_outputs",
+            "response_format",
+            "tools",
+            "tool_choice"
+        ]
+    },
+    "command-r-08-2024": {
+        "oid": "cohere/command-r-08-2024",
+        "hf_slug": "CohereLabs/c4ai-command-r-08-2024",
+        "name": "Command R (08-2024)",
+        "author": "cohere",
+        "reasoning": false,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 128000,
+            "output": 4000
+        },
+        "pricing": {
+            "input": "0.00000015",
+            "output": "0.0000006",
             "input_cache_read": null,
             "input_cache_write": null
         },
@@ -13824,6 +13829,42 @@
             "web_search_options"
         ]
     },
+    "llama-3.1-70b-it": {
+        "oid": "meta-llama/llama-3.1-70b-instruct",
+        "hf_slug": "meta-llama/Meta-Llama-3.1-70B-Instruct",
+        "name": "Llama 3.1 70B Instruct",
+        "author": "meta-llama",
+        "reasoning": false,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 131072,
+            "output": 8192
+        },
+        "pricing": {
+            "input": "0.00000072",
+            "output": "0.00000072",
+            "input_cache_read": null,
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "top_k",
+            "stop",
+            "tools",
+            "tool_choice"
+        ]
+    },
     "llama-3.1-8b-it": {
         "oid": "meta-llama/llama-3.1-8b-instruct",
         "hf_slug": "meta-llama/Meta-Llama-3.1-8B-Instruct",
@@ -13863,42 +13904,6 @@
             "min_p",
             "logit_bias",
             "response_format"
-        ]
-    },
-    "llama-3.1-70b-it": {
-        "oid": "meta-llama/llama-3.1-70b-instruct",
-        "hf_slug": "meta-llama/Meta-Llama-3.1-70B-Instruct",
-        "name": "Llama 3.1 70B Instruct",
-        "author": "meta-llama",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 131072,
-            "output": 8192
-        },
-        "pricing": {
-            "input": "0.00000072",
-            "output": "0.00000072",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "top_k",
-            "stop",
-            "tools",
-            "tool_choice"
         ]
     },
     "mistral-nemo": {
@@ -14077,6 +14082,52 @@
             "seed"
         ]
     },
+    "gpt-4o-2024-05-13": {
+        "oid": "openai/gpt-4o-2024-05-13",
+        "hf_slug": null,
+        "name": "GPT-4o (2024-05-13)",
+        "author": "openai",
+        "reasoning": false,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image",
+                "file"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 128000,
+            "output": 4096
+        },
+        "pricing": {
+            "input": "0.000005",
+            "output": "0.000015",
+            "input_cache_read": null,
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "temperature",
+            "top_p",
+            "max_completion_tokens",
+            "tools",
+            "tool_choice",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "web_search_options",
+            "seed",
+            "logit_bias",
+            "logprobs",
+            "top_logprobs",
+            "response_format",
+            "structured_outputs"
+        ]
+    },
     "gpt-4o": {
         "oid": "openai/gpt-4o",
         "hf_slug": null,
@@ -14122,52 +14173,6 @@
             "top_logprobs",
             "top_p",
             "web_search_options"
-        ]
-    },
-    "gpt-4o-2024-05-13": {
-        "oid": "openai/gpt-4o-2024-05-13",
-        "hf_slug": null,
-        "name": "GPT-4o (2024-05-13)",
-        "author": "openai",
-        "reasoning": false,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text",
-                "image",
-                "file"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 128000,
-            "output": 4096
-        },
-        "pricing": {
-            "input": "0.000005",
-            "output": "0.000015",
-            "input_cache_read": null,
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "temperature",
-            "top_p",
-            "max_completion_tokens",
-            "tools",
-            "tool_choice",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "web_search_options",
-            "seed",
-            "logit_bias",
-            "logprobs",
-            "top_logprobs",
-            "response_format",
-            "structured_outputs"
         ]
     },
     "mythomax-l2-13b": {
