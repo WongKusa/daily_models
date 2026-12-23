@@ -869,8 +869,7 @@
             "presence_penalty",
             "repetition_penalty",
             "logit_bias",
-            "reasoning_effort",
-            "strict_tool_schemas"
+            "reasoning_effort"
         ]
     },
     "ergo-1.0": {
@@ -4096,12 +4095,12 @@
         },
         "limit": {
             "context": 1048576,
-            "output": null
+            "output": 131072
         },
         "pricing": {
-            "input": "0.00000014",
-            "output": "0.00000028",
-            "input_cache_read": "0.0000000028",
+            "input": "0.000000126",
+            "output": "0.000000252",
+            "input_cache_read": "0.0000000027",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -4113,16 +4112,10 @@
             "stop",
             "frequency_penalty",
             "presence_penalty",
-            "repetition_penalty",
-            "top_k",
-            "seed",
-            "min_p",
-            "logit_bias",
             "response_format",
-            "structured_outputs",
             "tools",
             "tool_choice",
-            "strict_tool_schemas"
+            "structured_outputs"
         ]
     },
     "mimo-v2.6-pro": {
@@ -4146,12 +4139,12 @@
         },
         "limit": {
             "context": 1048576,
-            "output": null
+            "output": 131072
         },
         "pricing": {
-            "input": "0.000000387",
-            "output": "0.000000783",
-            "input_cache_read": "0.00000000324",
+            "input": "0.0000003655",
+            "output": "0.0000007395",
+            "input_cache_read": "0.00000000306",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -4160,18 +4153,15 @@
             "max_tokens",
             "temperature",
             "top_p",
+            "top_k",
+            "repetition_penalty",
             "stop",
             "frequency_penalty",
             "presence_penalty",
-            "repetition_penalty",
-            "top_k",
-            "seed",
-            "min_p",
-            "logit_bias",
-            "response_format",
-            "structured_outputs",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "response_format",
+            "structured_outputs"
         ]
     },
     "grok-4.7": {
@@ -5927,51 +5917,6 @@
             "structured_outputs",
             "response_format",
             "verbosity"
-        ]
-    },
-    "ling-3.0-flash": {
-        "oid": "inclusionai/ling-3.0-flash",
-        "hf_slug": "inclusionAI/Ling-3.0-flash",
-        "name": "Ling 3.0 Flash",
-        "author": "inclusionai",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": 32768
-        },
-        "pricing": {
-            "input": "0.000000021",
-            "output": "0.000000063",
-            "input_cache_read": "0.0000000042",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "temperature",
-            "top_p",
-            "top_k",
-            "max_tokens",
-            "stop",
-            "seed",
-            "frequency_penalty",
-            "presence_penalty",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice",
-            "logprobs",
-            "top_logprobs"
         ]
     },
     "gemini-3.6-flash": {
@@ -7813,7 +7758,7 @@
         "name": "Gemma 4 31B",
         "author": "google",
         "reasoning": true,
-        "tool_call": false,
+        "tool_call": true,
         "release_date": null,
         "modalities": {
             "input": [
@@ -7827,22 +7772,33 @@
         },
         "limit": {
             "context": 262144,
-            "output": 65024
+            "output": 235929
         },
         "pricing": {
             "input": "0.0000001",
-            "output": "0.00000034",
-            "input_cache_read": "0.0000001",
+            "output": "0.00000029",
+            "input_cache_read": "0.000000035",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "temperature",
             "max_tokens",
+            "temperature",
+            "top_p",
             "stop",
+            "frequency_penalty",
+            "presence_penalty",
             "seed",
-            "top_p"
+            "top_k",
+            "min_p",
+            "logit_bias",
+            "response_format",
+            "structured_outputs",
+            "repetition_penalty",
+            "parallel_tool_calls",
+            "tools",
+            "tool_choice"
         ]
     },
     "qwen3.6-plus": {
@@ -9440,51 +9396,6 @@
             "tools",
             "stop",
             "structured_outputs"
-        ]
-    },
-    "nemotron-3-nano-30b-a3b": {
-        "oid": "nvidia/nemotron-3-nano-30b-a3b",
-        "hf_slug": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-        "name": "Nemotron 3 Nano 30B A3B",
-        "author": "nvidia",
-        "reasoning": true,
-        "tool_call": true,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 262144,
-            "output": null
-        },
-        "pricing": {
-            "input": "0.00000006",
-            "output": "0.00000024",
-            "input_cache_read": "0.000000012",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "top_k",
-            "logit_bias",
-            "repetition_penalty",
-            "response_format",
-            "structured_outputs",
-            "tools",
-            "tool_choice"
         ]
     },
     "gpt-5.2-chat": {
@@ -11364,51 +11275,6 @@
             "logit_bias",
             "structured_outputs",
             "response_format"
-        ]
-    },
-    "hermes-4-405b": {
-        "oid": "nousresearch/hermes-4-405b",
-        "hf_slug": "NousResearch/Hermes-4-405B",
-        "name": "Hermes 4 405B",
-        "author": "nousresearch",
-        "reasoning": true,
-        "tool_call": false,
-        "release_date": null,
-        "modalities": {
-            "input": [
-                "text"
-            ],
-            "output": [
-                "text"
-            ]
-        },
-        "limit": {
-            "context": 131072,
-            "output": null
-        },
-        "pricing": {
-            "input": "0.000001",
-            "output": "0.000003",
-            "input_cache_read": "0.0000002",
-            "input_cache_write": null
-        },
-        "supported_parameters": [
-            "reasoning",
-            "include_reasoning",
-            "max_tokens",
-            "temperature",
-            "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "seed",
-            "top_k",
-            "logit_bias",
-            "logprobs",
-            "top_logprobs",
-            "response_format",
-            "structured_outputs",
-            "repetition_penalty"
         ]
     },
     "deepseek-chat-v3.1": {
