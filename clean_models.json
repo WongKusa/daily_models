@@ -1,4 +1,49 @@
 {
+    "kimi-k3.2-flash": {
+        "oid": "moonshotai/kimi-k3.2-flash",
+        "hf_slug": null,
+        "name": "Kimi K3.2 Flash",
+        "author": "moonshotai",
+        "reasoning": true,
+        "tool_call": true,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text",
+                "image",
+                "video"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 1048576,
+            "output": null
+        },
+        "pricing": {
+            "input": "0.0000003",
+            "output": "0.0000012",
+            "input_cache_read": "0.000000006",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "structured_outputs",
+            "response_format",
+            "tool_choice",
+            "tools",
+            "logprobs",
+            "top_logprobs"
+        ]
+    },
     "voxtral-mini-transcribe-realtime-3": {
         "oid": "mistralai/voxtral-mini-transcribe-realtime-3",
         "hf_slug": null,
@@ -78,7 +123,7 @@
     "hy4.1-flash": {
         "oid": "tencent/hy4.1-flash",
         "hf_slug": "tencent/Hy4.1-flash",
-        "name": "Hy4.1 flash",
+        "name": "Hy4.1 flash (TEE)",
         "author": "tencent",
         "reasoning": true,
         "tool_call": true,
@@ -97,24 +142,29 @@
             "output": 65536
         },
         "pricing": {
-            "input": "0.000000035",
-            "output": "0.0000001405",
-            "input_cache_read": "0.0000000015",
+            "input": "0.00000015",
+            "output": "0.0000006",
+            "input_cache_read": "0.000000015",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "seed",
+            "top_k",
+            "repetition_penalty",
             "response_format",
             "structured_outputs",
             "tools",
             "tool_choice",
-            "temperature",
-            "top_p",
-            "stop",
-            "max_completion_tokens",
-            "reasoning_effort",
-            "max_tokens"
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "inworld-stt-1.5-realtime": {
@@ -992,9 +1042,9 @@
             "output": 1048576
         },
         "pricing": {
-            "input": "0.00000018",
-            "output": "0.000003",
-            "input_cache_read": "0.00000018",
+            "input": "0.00000024",
+            "output": "0.000001",
+            "input_cache_read": "0.00000024",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -4655,7 +4705,7 @@
     "deepseek-v4.1-flash": {
         "oid": "deepseek/deepseek-v4.1-flash",
         "hf_slug": "deepseek-ai/DeepSeek-V4.1-Flash",
-        "name": "DeepSeek V4.1 Flash (batch)",
+        "name": "DeepSeek V4.1 Flash",
         "author": "deepseek",
         "reasoning": true,
         "tool_call": true,
@@ -4671,31 +4721,32 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 384000
+            "output": 1048576
         },
         "pricing": {
             "input": "0.00000005",
-            "output": "0.00000015",
-            "input_cache_read": "0.000000004",
+            "output": "0.00000024",
+            "input_cache_read": "0.000000018",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "frequency_penalty",
-            "max_tokens",
-            "presence_penalty",
-            "seed",
-            "stop",
             "temperature",
-            "top_k",
             "top_p",
+            "top_k",
+            "min_p",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "stop",
+            "seed",
+            "max_tokens",
+            "logit_bias",
             "response_format",
             "structured_outputs",
             "tools",
-            "tool_choice",
-            "logprobs",
-            "top_logprobs"
+            "tool_choice"
         ]
     },
     "gpt-6-astra": {
@@ -5504,9 +5555,9 @@
             "output": 393216
         },
         "pricing": {
-            "input": "0.00000066",
-            "output": "0.00000198",
-            "input_cache_read": "0.000000022",
+            "input": "0.0000005808",
+            "output": "0.0000017424",
+            "input_cache_read": "0.00000005808",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -5515,14 +5566,15 @@
             "max_tokens",
             "temperature",
             "top_p",
-            "stop",
-            "frequency_penalty",
+            "seed",
             "presence_penalty",
-            "logprobs",
-            "top_logprobs",
+            "response_format",
+            "top_k",
+            "frequency_penalty",
+            "stop",
+            "structured_outputs",
             "tools",
-            "tool_choice",
-            "response_format"
+            "tool_choice"
         ]
     },
     "grok-4.6": {
@@ -5894,7 +5946,7 @@
         },
         "limit": {
             "context": 1000000,
-            "output": 65536
+            "output": 131072
         },
         "pricing": {
             "input": "0.00000003",
@@ -5914,7 +5966,10 @@
             "logprobs",
             "top_logprobs",
             "tools",
-            "tool_choice"
+            "tool_choice",
+            "top_k",
+            "frequency_penalty",
+            "stop"
         ]
     },
     "voyage-multimodal-3.5": {
@@ -7392,7 +7447,7 @@
         "pricing": {
             "input": "0.0000003",
             "output": "0.0000018",
-            "input_cache_read": null,
+            "input_cache_read": "0.00000003",
             "input_cache_write": "0.000000375"
         },
         "supported_parameters": [
@@ -7439,7 +7494,7 @@
         "pricing": {
             "input": "0.0000001875",
             "output": "0.000001125",
-            "input_cache_read": null,
+            "input_cache_read": "0.00000001875",
             "input_cache_write": "0.000000234375"
         },
         "supported_parameters": [
@@ -7979,7 +8034,7 @@
         "pricing": {
             "input": "0.000000325",
             "output": "0.00000195",
-            "input_cache_read": null,
+            "input_cache_read": "0.0000000325",
             "input_cache_write": "0.00000040625"
         },
         "supported_parameters": [
