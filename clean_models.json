@@ -19,7 +19,7 @@
         },
         "limit": {
             "context": 1048576,
-            "output": null
+            "output": 943718
         },
         "pricing": {
             "input": "0.0000003",
@@ -31,17 +31,14 @@
             "reasoning",
             "include_reasoning",
             "max_tokens",
+            "stop",
             "temperature",
             "top_p",
-            "stop",
-            "frequency_penalty",
-            "presence_penalty",
-            "structured_outputs",
             "response_format",
-            "tool_choice",
+            "structured_outputs",
             "tools",
-            "logprobs",
-            "top_logprobs"
+            "tool_choice",
+            "parallel_tool_calls"
         ]
     },
     "voxtral-mini-transcribe-realtime-3": {
@@ -2408,7 +2405,7 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 65536
+            "output": 64000
         },
         "pricing": {
             "input": "0.000000417",
@@ -2419,11 +2416,13 @@
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "temperature",
-            "stop",
-            "max_completion_tokens",
-            "reasoning_effort",
             "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "top_k",
             "response_format",
             "structured_outputs",
             "tools",
@@ -4330,9 +4329,9 @@
             "output": 131072
         },
         "pricing": {
-            "input": "0.00000014",
-            "output": "0.00000028",
-            "input_cache_read": "0.0000000028",
+            "input": "0.00000007",
+            "output": "0.00000014",
+            "input_cache_read": "0.0000000014",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -5594,33 +5593,28 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 1048576
+            "output": 393216
         },
         "pricing": {
-            "input": "0.00000077",
-            "output": "0.0000043",
-            "input_cache_read": "0.000000274",
+            "input": "0.0000005808",
+            "output": "0.0000017424",
+            "input_cache_read": "0.00000005808",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
+            "max_tokens",
             "temperature",
             "top_p",
-            "top_k",
-            "min_p",
-            "frequency_penalty",
-            "presence_penalty",
-            "repetition_penalty",
-            "stop",
             "seed",
-            "max_tokens",
-            "logit_bias",
+            "presence_penalty",
             "response_format",
+            "top_k",
+            "frequency_penalty",
+            "stop",
             "structured_outputs",
             "tools",
-            "logprobs",
-            "top_logprobs",
             "tool_choice",
             "parallel_tool_calls"
         ]
@@ -7793,10 +7787,12 @@
             "frequency_penalty",
             "presence_penalty",
             "repetition_penalty",
+            "response_format",
             "tools",
             "tool_choice",
-            "response_format",
-            "parallel_tool_calls"
+            "parallel_tool_calls",
+            "logprobs",
+            "top_logprobs"
         ]
     },
     "deepseek-v4-flash": {
