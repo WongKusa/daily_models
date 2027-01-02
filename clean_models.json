@@ -1,4 +1,39 @@
 {
+    "river-1-base": {
+        "oid": "river/river-1-base",
+        "hf_slug": "riverai-org/River-1-Base",
+        "name": "River-1 Base",
+        "author": "river",
+        "reasoning": false,
+        "tool_call": false,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 1048576,
+            "output": 131072
+        },
+        "pricing": {
+            "input": "0.0000005",
+            "output": "0.0000025",
+            "input_cache_read": "0.00000005",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "temperature",
+            "top_p",
+            "top_k",
+            "seed",
+            "max_tokens",
+            "stop"
+        ]
+    },
     "kimi-k3.2-flash": {
         "oid": "moonshotai/kimi-k3.2-flash",
         "hf_slug": null,
@@ -515,9 +550,9 @@
             "output": 262144
         },
         "pricing": {
-            "input": "0.000000042",
-            "output": "0.00000012",
-            "input_cache_read": "0.000000005",
+            "input": "0.000000084",
+            "output": "0.00000024",
+            "input_cache_read": "0.00000001",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -534,7 +569,8 @@
             "tools",
             "tool_choice",
             "logprobs",
-            "top_logprobs"
+            "top_logprobs",
+            "parallel_tool_calls"
         ]
     },
     "mistral-5-flash": {
@@ -559,9 +595,9 @@
             "output": 262144
         },
         "pricing": {
-            "input": "0.000000084",
-            "output": "0.00000024",
-            "input_cache_read": "0.00000001",
+            "input": "0.000000168",
+            "output": "0.00000048",
+            "input_cache_read": "0.00000002",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -578,7 +614,8 @@
             "tools",
             "tool_choice",
             "logprobs",
-            "top_logprobs"
+            "top_logprobs",
+            "parallel_tool_calls"
         ]
     },
     "nex-ic": {
@@ -3020,32 +3057,28 @@
         },
         "limit": {
             "context": 1048576,
-            "output": 524288
+            "output": 1048576
         },
         "pricing": {
             "input": "0.00000009",
-            "output": "0.00000038",
-            "input_cache_read": "0.000000009",
+            "output": "0.00000045",
+            "input_cache_read": "0.0000000075",
             "input_cache_write": null
         },
         "supported_parameters": [
             "reasoning",
             "include_reasoning",
-            "frequency_penalty",
-            "logit_bias",
             "max_tokens",
-            "min_p",
+            "temperature",
             "presence_penalty",
             "repetition_penalty",
-            "seed",
+            "frequency_penalty",
             "stop",
-            "temperature",
-            "top_k",
             "top_p",
-            "response_format",
+            "structured_outputs",
             "tools",
             "tool_choice",
-            "structured_outputs",
+            "response_format",
             "parallel_tool_calls"
         ]
     },
@@ -4028,6 +4061,44 @@
             "tool_choice"
         ]
     },
+    "solar-mini4": {
+        "oid": "upstage/solar-mini4",
+        "hf_slug": null,
+        "name": "Solar Mini 4",
+        "author": "upstage",
+        "reasoning": true,
+        "tool_call": false,
+        "release_date": null,
+        "modalities": {
+            "input": [
+                "text"
+            ],
+            "output": [
+                "text"
+            ]
+        },
+        "limit": {
+            "context": 524288,
+            "output": 131072
+        },
+        "pricing": {
+            "input": "0.00000005",
+            "output": "0.0000002",
+            "input_cache_read": "0.000000005",
+            "input_cache_write": null
+        },
+        "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "temperature",
+            "max_tokens",
+            "top_p",
+            "frequency_penalty",
+            "presence_penalty",
+            "response_format",
+            "structured_outputs"
+        ]
+    },
     "command-a-plus": {
         "oid": "cohere/command-a-plus",
         "hf_slug": "CohereLabs/command-a-plus-05-2026-bf16",
@@ -4989,10 +5060,10 @@
             "output": 65536
         },
         "pricing": {
-            "input": "0.000000375",
-            "output": "0.000001875",
-            "input_cache_read": "0.0000000375",
-            "input_cache_write": "0.00000004166666666666667"
+            "input": "0.00000075",
+            "output": "0.00000375",
+            "input_cache_read": "0.000000075",
+            "input_cache_write": "0.00000008333333333333334"
         },
         "supported_parameters": [
             "reasoning",
@@ -5457,10 +5528,10 @@
             "output": 65536
         },
         "pricing": {
-            "input": "0.000000375",
-            "output": "0.000001875",
-            "input_cache_read": "0.0000000375",
-            "input_cache_write": "0.00000004166666666666667"
+            "input": "0.00000075",
+            "output": "0.00000375",
+            "input_cache_read": "0.000000075",
+            "input_cache_write": "0.00000008333333333333334"
         },
         "supported_parameters": [
             "reasoning",
@@ -6201,10 +6272,10 @@
             "output": 65536
         },
         "pricing": {
-            "input": "0.000000375",
-            "output": "0.000001875",
-            "input_cache_read": "0.0000000375",
-            "input_cache_write": "0.00000004166666666666667"
+            "input": "0.00000075",
+            "output": "0.00000375",
+            "input_cache_read": "0.000000075",
+            "input_cache_write": "0.00000008333333333333334"
         },
         "supported_parameters": [
             "reasoning",
@@ -7462,7 +7533,7 @@
         "pricing": {
             "input": "0.0000015",
             "output": "0.0000075",
-            "input_cache_read": null,
+            "input_cache_read": "0.00000015",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7776,9 +7847,9 @@
             "output": 393216
         },
         "pricing": {
-            "input": "0.0000009",
-            "output": "0.0000017",
-            "input_cache_read": "0.00000008",
+            "input": "0.0000004225",
+            "output": "0.000000845",
+            "input_cache_read": "0.000000035",
             "input_cache_write": null
         },
         "supported_parameters": [
@@ -7786,12 +7857,12 @@
             "include_reasoning",
             "temperature",
             "top_p",
-            "top_k",
-            "frequency_penalty",
             "max_tokens",
+            "stop",
+            "response_format",
+            "structured_outputs",
             "tools",
-            "tool_choice",
-            "response_format"
+            "tool_choice"
         ]
     },
     "deepseek-v4-flash": {
